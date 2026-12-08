@@ -1,0 +1,318 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="javaScript.css">
+  <script src="https://kit.fontawesome.com/9d00643829.js" crossorigin="anonymous"></script>
+  <script src="js_strings.js" defer></script>
+  <title>JavaScript |Strings</title>
+</head>
+<body class="javaScriptStrings">
+
+<h1 class="text-center display-1 heading">JavaScript Strings</h1>
+<p class="text-center display-3 heading">You can use quotes inside the Strings as long as they don't match the " " wrapping the string.</p>
+<div class="container-fluid d-flex pt-3 pb-3 border border-5 border-dark strings">
+
+    <div class="container-sm pt-3 pb-3 border border-3 border-light strs">
+        <h2>Use " " or ' ' to contain/wrap strings.</h2>
+        <p id="str1"></p>
+    </div>
+    <div class="container-sm pt-3 pb-3 border border-3 border-light strs">
+        <h2>Templates are strings enclosed in backticks (`This is a template string`).</h2>
+        <p>Templates allow single and double quotes inside a string.</p>
+        <p id="str2"></p>
+    </div>
+
+</div>
+
+<div class="container-fluid text-center str-length">
+
+    <div class="container-sm border border-3 border-dark strs1">
+        <h1>JavaScript Strings</h1>
+        <h2>The length Property</h2>
+        <p>The length of the string is: </p>
+        <p id="str-len"></p>
+    </div>
+    <div class="container-sm border border-3 border-dark strs2">
+        <h1>The backslash escape character (\) turns special characters into string characters:</h1>
+        <img src="images/escapeCharacters.png" alt="Excape Characters" class="rounded-corners" width="650" height="400">
+        <div class="container-sm text-white bg-dark pt-3" style="width:50%; margin:auto";>
+          <p id="escape-chr"></p>          
+        </div>
+        <img src="images/escape.png" alt="Excape Characters" class="circle" width="650" height="400">
+    </div>
+    <div class="container-sm border border-3 border-dark strs3">
+        <h1>The safest way to break a code line in a string is using string addition.</h1>
+        <p>document.getElementById("add-strs").innerHTML = "Hello " +
+           "Jack Ah Black Ah Bean";</p>
+        <p id="add-strs"></p>
+    </div>
+    <div class="container-md border border-4 border-light strs4">
+        <h1>Multiline Strings</h1>
+        <h2 class="text-primary" id="multi"></h2>       
+    </div>
+    <div class="container-sm border border-5 pt-5 pb-5 text-center text-white dont">
+        <h1 class="display-3">Never Create Strings as Objects</h1>
+        <p class="text-danger">Strings and objects cannot be safely compared.</p>
+    </div>
+    <div class="container-md border border-4 border-light strs4">
+        <h1>JavaScript Template Strings</h1>
+        <h2>Variables in Strings</h2>
+        <p class="text-warning" id="temple"></p>
+    </div>
+    <div class="container-sm border border-5 pt-5 pb-5 text-center text-white dont">
+        <h1>JavaScript Template Strings</h1>
+        <h2>Expressions in Strings</h2>
+        <p  class="text-info" id="express"></p>
+    </div>
+    <div class="container-sm border border-5 pt-5 pb-5 text-white dont">
+        <h1 class="text-center">JavaScript HTML Template Strings</h1>
+        <p class="text-primary" id="html-temp-str"></p>
+    </div>
+</div>
+
+<div class="container-fluid d-flex pt-5 pb-5 string-methods">
+    <div class="container-sm pt-2 pb-2 mx-2 mth1">
+        <h1>JavaScript String charAt()</h1>
+        <p>The charAt() method returns the character at a specified index (position) in a string:</p>
+        <p id="meth1" class="mth2"></p>
+    </div>
+    <div class="container-sm pt-2 pb-2 mx-2 mth1">
+        <h1>JavaScript String charCodeAt()</h1>
+        <p>The method returns a UTF-16 code (an integer between 0 and 65535).</p>
+        <p id="meth2" class="mth2"></p>
+    </div>
+    <div class="container-sm pt-2 pb-2 mx-2 mth1">
+        <h1>The codePointAt() Method</h1>
+        <p>codePointAt() returns the code point at a specidied position in a string.</p>
+        <p>Get the code point at the first character:</p>
+        <p id="meth3" class="mth2"></p>
+    </div>
+    <div class="container-sm pt-2 pb-2 mx-2 mth1">
+        <h1>JavaScript String at()</h1>
+        <p>The at() method returns an indexed element from a string</p>
+        <p id="meth4"class="mth2"></p>
+    </div>
+    <div class="container-sm pt-2 pb-2 mx-2 mth1">
+        <h1>The at() method is a new addition to JavaScript.</h1>
+        <p>It allows the use of negative indexes while charAt() do not.</p>
+        <p id="meth5" class="mth2"></p>
+    </div>   
+</div>
+
+<div class="container-fluid d-flex pt-5 pb-5 string-methods">
+    <div class="container-sm pt-2 pb-2 mx-2 mth1">
+        <h1>JavaScript String concat()</h1>
+        <p>It joins two or more strings</p>
+        <button type="button" onclick="funFunction()" class=" mth2">Press Me</button>
+        <p id="meth6"></p>
+    </div>
+    <div class="container-sm pt-2 pb-2 mx-2 mth1">
+        <h1>JavaScript String slice()</h1>
+        <p>slice() extracts a part of a string and returns the extracted part in a new string.</p>
+        <p>The method takes 2 parameters: start position, and end position (end not included)</p>
+        <p id="meth7" class="mth2"></p>
+    </div>
+    <div class="container-sm pt-2 pb-2 mx-2 mth1">
+        <h1>JavaScript String slice()</h1>
+        <p>If you omit the second parameter, the method will slice out the rest of the string</p>
+        <p id="meth8" class="mth2"></p>
+    </div>
+    <div class="container-sm pt-2 pb-2 mx-2 mth1">
+        <h1>Negative String slice</h1>
+        <p>If a parameter is negative, the position is counted from the end of the string.</p>
+        <p>Extract a part of a string counting from the end:</p>
+        
+        <p id="meth9" class="mth2"></p>
+    </div>
+</div>
+
+<div class="container-fluid d-flex pt-5 pb-5 string-methods">
+    <div class="container-sm pt-2 pb-2 mx-2 mth1">
+        <h1>JavaScript String Methods</h1>
+        <p>The <em><mark>substring() method</mark></em> extracts a part of a string and returns the extracted parts in a new string:</p>
+        <p id="meth10" class="mth2"></p>
+    </div>
+    <div class="container-sm pt-2 pb-2 mx-2 mth1">
+        <h1>The substring() method</h1>
+        <p>If you omit the second parameter, substring() will slice out the rest of the string</p>
+        <p id="meth11" class="mth2"></p>
+    </div>
+    <div class="container-sm pt-2 pb-2 mx-2 mth1">
+       <h1>JavaScript String substr()</h1>
+       <p>The difference is that the second parameter specifies the length of the extracted part.</p>
+         <img src="images/sbstr.png" alt="substr() method" width="450" height="400" class="img-thumbnail">
+        <p id="meth12" class="mth2"></p>
+    </div>
+</div>
+
+<div class="container-fluid d-flex pt-5 pb-5 string-methods">
+    <div class="container-sm pt-2 pb-2 mx-2 mth1">
+        <h1>JavaScript String toUpperCase()</h1>
+        <p>Convert string to uppercase.</p>
+        <button type="button" onclick="upperFunction()" class="btn btn-primary my-3">Click It!</button>
+        <p id="meth13" class="mth2">hello world!</p>
+    </div>
+    <div class="container-sm pt-2 pb-2 mx-2 mth1">
+        <h1>JavaScript String toLowerCase()</h1>
+        <p>Convert string to lowercase.</p>
+        <button type="button" class="btn btn-info my-3" onclick="lowerFunction()">Push the button!</button>
+        <p id="meth14" class="mth2">GOODBYE CRUEL wOrld!</p>
+    </div>
+    <div class="container-sm pt-2 pb-2 mx-2 mth1">
+        <h1>JavaScript String isWellFormed()</h1>
+        <button type="button" onclick="trueFunction()" class="btn btn-success my-3">Give it a Go!</button>
+        <p id="meth15" class="mth2">"Hello world!"</p><br>
+
+        <button type="button" onclick="falseFunction()" class="btn btn-dark my-3">Push It!</button>
+        <p id="meth16" class="mth2">"Hello world \uD800"</p>
+    </div>
+    <div class="container-sm pt-2 pb-2 mx-2 mth1">
+        <h1>JavaScript String toWellFormed()</h1>
+        <button type="button" onclick="toWellFunction()" class="btn btn-danger my-3">Press Button!</button>
+        <p id="meth17" class="mth2">"Hey Earth \uD800";</p>
+    </div>
+</div>
+
+<div class="container-fluid d-flex pt-5 pb-5 string-methods">
+    <div class="container-sm pt-2 pb-2 mx-2 mth1">
+        <h1>JavaScript String trim()</h1>
+        <p>The trim() method removes whitespace from both sides of a string</p>
+        <button type="button" onclick="trimFunction()" class="btn btn-light my-3">Click the Button!</button>
+        <p id="meth18" class="mth2">"      Hello World!      ";</p>
+    </div>
+    <div class="container-sm pt-2 pb-2 mx-2 mth1">
+        <h1>JavaScript String trimStart()</h1>
+        <p>The trimStart() method works like trim(), but removes whitespace only from the start of a string.</p>
+        <button type="button" onclick="trimStartFunction()" class="btn btn-warning my-3">Button Here</button>
+        <p id="meth19" class="mth2">"     Hello World!     ";</p>
+        
+        <h1>JavaScript String trimEnd()</h1>
+        <p>The trimEnd() method works like trim(), but removes whitespace only from the end of a string.</p>
+        <button type="button" onclick="trimEndFunction()" class="btn btn-secondary my-3">Here is the Button</button>
+        <p id="meth20" class="mth2">"     Hello World!     ";</p>
+    </div>
+
+    <div class="container-sm pt-2 pb-2 mx-2 mth1">
+        <h1>JavaScript String padStart()</h1>
+        <p>The padStart() method pads a string from the start.</p>
+        <p>It pads a string with another string (multiple times) until it reaches a given length.</p>
+        <button type="button" onclick="padStartFunction()" class="btn my-3 padStart">Butt PadStart</button>
+        <p id="meth21" class="mth2">let text = "5";<br>
+                                    text = text.padStart(4,"0");</p>
+
+        <h1>The padEnd() Method</h1>
+        <p>This method pads a string at the end.</p>
+        <button type="button" onclick="padEndFunction()" class="btn my-3 padEnd">Butt PadEnd</button>
+        <p id="meth22" class="mth2">let text = "5";<br>
+                                    document.getElementById("demo").innerHTML = text.padEnd(4,"x");</p>
+    </div>
+    <div class="container-sm pt-2 pb-2 mx-2 mth1">
+        <h1>JavaScript String repeat()</h1>
+        <ul class="list-group">
+            <li class="list-group-item active">The repeat() method returns a string with a number of copies of a string.</li>
+            <li class="list-group-item">The repeat() method returns a new string.</li>
+            <li class="list-group-item">The repeat() method does not change the original string.</li>
+        </ul>
+        <button type="button" onclick="repeatFunction()" class="btn my-3 repeat">Repeat Repeat</button>
+        <p id="meth23" class="mth2">"GOODBYE CRUEL World"</p>
+    </div>
+</div>
+
+<div class="container-fluid d-flex pt-5 pb-5 string-methods">
+    <div class="container-sm pt-2 pb-2 mx-2 mth1">
+        <h1>Replacing String Content</h1>
+        <p>The replace() method replaces a specified value with another value in a string:</p>
+        <p>Original text: "Please visit Microsoft...."</p>
+        <p>New text:</p>
+        <p id="meth24" class="mth2"></p>
+    </div>
+    <div class="container-sm pt-2 pb-2 mx-2 mth1">
+        <h1>Regular Expressions(Written without quotes).</h1>
+        <p>To replace all matches, use a regular expression with a /g flag (global match)</p>
+        <button type="button" onclick="exFunction()" class="btn my-3 express">*Click the button*</button>
+        <p id="meth25" class="mth2">let text = "Please visit Microsoft and Microsoft!";<br>
+                                    let newText = text.replace(/Microsoft/g, "CatCountryCorner");</p>
+    </div>
+    <div class="container-sm pt-2 pb-2 mx-2 mth1">
+        <h1>To replace case insensitive, use a regular expression with an /i flag (insensitive):</h1>
+        <button type="button" onclick="insensitiveFuncion()" class="btn btn-lg btn-primary my-3 insense">Press the Button</button>
+        <p id="meth26" class="mth2">let text = "Please visit Microsoft!";
+                                    let newText = text.replace(/MICROSOFT/i, "W3Schools");</p>
+        <button type="button" onclick="resetInsensitiveFunction()" class="btn btn-sm btn-secondary my-3">Reset</button>
+    </div>
+    <div class="container-sm pt-2 pb-2 mx-2 mth1">
+        <h1>JavaScript String ReplaceAll()</h1>
+        <p>This method allows you to spsecify a regular expression instead of a string to be replaced.</p>
+        <p>If the parameter is a regeular expression, the global flag (g) must be set, otherwise a typrError is thrown.</p>
+        <button type="button" onclick="replaceAllFunction()" class="btn btn-lg btn-info my-3 relaceAll">Click the Button</button>
+        
+        <p id="meth27" class="mth2">text = text.replaceAll("Cats","Dogs");
+                                    text = text.replaceAll("cats","dogs");</p>
+        <button type="button" onclick="resetReplaceAllFunction()" class="btn btn-sm btn-secondary my-3">Reset</button>
+
+    </div>
+    <div class="container-sm pt-2 pb-2 mx-2 mth1">
+        <h1>Using regular expression with replaceAll()</h1>
+        <button type="button" onclick="regExReplacAll()" class="btn btn-lg btn-danger my-3">Click the Button</button>
+        <p id="meth28" class="mth2">let text44 = "I love dogs. Dogs are very easy to love. Dogs are very popular";
+                                    text44 = text44.replaceAll(/Dogs/g, "Cats");
+                                    text44 = text44.replaceAll(/dogs/g, "cats");</p>
+        <button type="button" onclick="resetregExReplacAll()" class="btn btn-sm btn-success my-3">Reset</button>
+    </div>
+</div>
+<div class="container-fluid pt-3 pb-3">
+    <h1 class="display-3 text-center text-warning">A string can be converted to an array with the split() method:</h1>
+    
+    <div class="container-fluid d-flex pt-5 pb-5 string-methods">
+        <div class="container-sm pt-2 pb-2 mx-2 mth1">
+          <h1>JavaScript String split()</h1>
+          <p>If the parameter is (""), the returned array will be an array of single characters:</p>
+          <button type="button" onclick="strArrFunction()" class="btn btn-lg btn-dark border border-light border-5 my-3">Press the Button</button>
+          <p id="meth29" class="mth2">let text = "Hi little 🥨 fox!";
+                                const myArr = text.split("");</p>
+          <button type="button" onclick="resetStrArrFunction()" class="btn btn-sm btn-info my-3">Original Text</button>
+        </div>
+        <div class="container-sm pt-2 pb-2 mx-2 mth1">
+            <h1>If the parameter is (" "), the returned array will be an array of words:</h1>
+            <button type="button" onclick="split2Function()" class="btn btn-lg btn-primary border-5 border-light my-3">Click Me!</button>
+            <p id="meth30" class="mth2">let text = "The quick 🫒 brown fox.";
+                                        const myArr = text.split(" ");</p>
+            <button type="button" onclick="resetSplit2Function()" class="btn btn-sm btn-light border-dark border-5 my-3">Go Back<i class="fa-solid fa-eye fa-flip" style="color: rgb(58, 59, 230);"></i></button>
+        </div>
+        <div class="container-sm pt-2 pb-2 mx-2 mth1">
+            <h1>JavaScript Strings</h1>
+            <h2>The split() Method</h2>
+            <p>The spread operator breaks the family apart into individual people.</p>
+            <button type="button" onclick="spreadFunction()" class="btn btn-lg border-5 border-light btn-primary my-3"><i class="fa-solid fa-wand-magic-sparkles" style="color: rgb(255, 0, 0);"></i> Press It</button>
+            <p id="meth31" class="mth2">const text = "👨‍👩‍👧‍👦";
+                           const myArr = [...text];</p>
+            <button type="button" onclick="resetSpreadFunction()" class="btn btn-danger border-5 border-dark my-3">Go back</button>
+        </div>
+        <div class="container-sm pt-2 pb-2 mx-2 mth1">
+            <h1>JavaScript Strings</h1>
+            <h2>The split() Method</h2>
+            <p>The spread operator breaks the family apart into individual people.</p>
+            <p>Intl.Segmenter keeps them together safely.</p>
+            <button type="button" onclick="segmenterFunction()" class="btn btn-info border-5 border-dark my-3">Press the Button</button>
+            <p id="meth32" class="mth2">const text99 = "👨‍👩‍👧‍👦";
+                                        const segmenter = new Intl.Segmenter("en", { granularity: "grapheme" });
+                                        const myArr4 = Array.from(segmenter.segment(text99)).map(s => s.segment);
+                                        document.getElementById("meth32").innerHTML = JSON.stringify(myArr4);</p>
+            <button type="button" onclick="resetSegmenterFunction()" class="btn btn-sm btn-primary border-5 border-light my-3">Reset</button>
+        </div>
+    </div>
+</div>
+
+<div class="container-md">
+    <a  href="js_str_search.html" target="_blank" class="btn btn-lg btn-info border-5 border-dark my-3">Next Page</a>
+</div>
+
+
+
+</body>
+</html>
+

@@ -1,0 +1,176 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="javaScript.css">
+  <script src="java_operators.js" defer></script>
+  <title>JavaScript | Operators</title>
+</head>
+<body class="java-operators-page">
+
+<div class="container-lg text-center pt-3 operator">
+  <h1>JavaScript Operators</h1>
+  <h2>The Assignment (=) Operator</h2>
+  <p id="assign-oper"></p>
+</div>
+
+<div class="container-md text-center text-white pt-3 arithmetic">
+  <h1>JavaScript Arithmetic</h1>
+  <h2>The Plus (+) Operator</h2>
+  <p id="arithmetic"></p>
+
+  <h1>JavaScript Arithmetic</h1>
+  <h2>Arithmetic Operations</h2>
+  <p>A typical arithmetic operation takes two numbers (or expressions) and produces a new number.</p>
+    <img src="images/ladybug.jpg" class="img-thumbnail" alt="Lady Bug" width="200" height="150">
+  <p id="expression"></p>
+</div>
+
+<div class="container-sm text-center text-white pt-3 multiplication">
+  <h1>JavaScript Arithmetic</h1>
+  <h2>The Multiplication (*) Operator</h2>
+    <img src="images/decster1-hd-wallpaper.png" class="rounded-circle" alt="testing" width="300" height="200">
+  <p id="multi"></p>
+</div>
+
+<div class="container-sm text-center pt-3 string-operators">
+  <h1>JavaScript String Operators</h1>
+  <h2>The + Operator</h2>
+  <p>The + operator concatenates (adds) strings.</p>
+    <img src="images/elephantsoup.jpg" class="img-thumbnail" alt="Elephant" width="300" height="200">
+  <p id="str-oper"></p>
+  <div class="elle">
+    <h1>JavaScript Concatenation Operator</h1>
+    <h2>The += Operator</h2>
+    <p>The assignment operator += can concatenate strings.</p>
+    <p id="concat"></p>
+
+    <p>Adding a number and a string, returns a string.</p>
+    <p id="concat2"></p>
+  </div>
+</div>
+
+<div class="container-sm text-center pt-3 comparisons">
+  <h1>JavaScript Comparison</h1>
+  <h2>The > (greater than) Operator</h2>
+
+  <p>All conditional operators can be used on both numbers and strings.</p>
+  <p id="mix"></p>
+
+  <p>Assign 5 to x, and display the value of the comparison (x > 8).</p>
+  <p id="comparison"></p>
+</div>
+
+<div class="container-sm text-center pt-3 arith-operations">
+  <h1>JavaScript Arithmetic</h1>
+  <h2>Arithmetic Operations</h2>
+  <p>A typical arithmetic operation takes two numbers (or expressions) and produces a new number.</p>
+  <p><code>let aa = 10;<br>
+     let bb = 20;<br>
+     let xx = 100 + 50;<br>
+     let yy = aa + bb;<br>
+     let zz = (9 + 5) * xx;<br>
+     document.getElementById("aoo").innerHTML = xx;</code> <p id="aoo"></p><br>
+     <code>
+     document.getElementById("aooo").innerHTML = yy;</code> <p id="aooo"></p><br>
+     <code>
+     document.getElementById("aoooo").innerHTML = zz; <p id="aoooo"></code> </p><br>
+  </p>
+</div>
+
+<div class="container-sm text-center pt-3 text-white increment">
+  <h2>Incrementing (++) Operator</h2>
+  <p id="increm"></p>
+  <h2>The Decrementing (--) Operator</h2>
+  <p id="decrem"></p>
+  <h2>The Exponentiation (**) Operator</h2>
+  <h2>Math.pow() function also is used for exponents</h2>
+  <p id="exponent"></p>
+  <p id="Math.pow"></p>
+</div>
+
+<div class="container-sm text-center text-white pt-3 assignment">
+  <h1>JavaScript Assignments</h1>
+  <h2>Simple Assignment</h2>
+  <h3>The = Operator, <code>let x = "Is There anybody out there....."</code></h3>
+  <p id="assone"></p>
+
+  <h2>Addition Assignment</h2>
+  <h3>The += Operator, <code>let text = "Howdy"; text += " Ladies";</code></h3>
+  <p id="asstwo"></p>
+
+  <h2>Logical AND Assignment</h2>
+  <h3>The &&= Operator</h3>
+  <p>If the first value is true, the second value is assigned.</p>
+  <p><code>
+     let log1 = 1;
+     let log2 = x &&= 10;
+     document.getElementById("demo").innerHTML = "Value of log2 is: " + log2;</p></code>
+  <p id="logic"></p>
+
+  <h2>Logical OR Assignment</h2>
+  <h3>The ||= Operator</h3>
+  <p>If the first value is false, the second value is assigned:</p>
+  <code>
+  <p>let log10 = false; let log101 = log10 ||= 10;</p></code>
+  <p id="logic2"></p>
+  <code>
+  <p>let log20 = true; let log202 = log20 ||= 10;</p></code>
+  <p id="logic3"></p>
+
+  <h2>Nullish Coalescing Assignment</h2>
+  <h3>The ??= Operator</h3>
+  <p>If the first value is undefined or null, the second value is assigned.</p>
+  <p>If the first value is assigned(not undefined, x = 0) the second value is not assigned</p>
+  <p><code>let null1;<br>
+           null1 ??= 10;<br>
+           document.getElementById('null').innerHTML = "null1 is: " + null1;</code><br>
+           This value is undefined so the second value is displayed.</p>
+  <p id="null"></p>
+
+  <h2>The Spread Operator</h2>
+  <h3>The ... Operator</h3>
+  <p id="spread"></p>
+</div>
+
+<div class="container-sm text-center pt-3 comparison">
+  <h1>JavaScriptComparison</h1>
+  <h2>Comparison Operators</h2>
+  <p>All conditional operators can be used on numbers and strings</p>
+    <img src="images/elephant.jpg" class="img-thumbnail" alt="Elephant" width="300" height="200">
+  <p id="comp1"></p>
+  <p id="comp2"></p>
+
+  <h2>Comparing Different Types</h2>
+  <p>Input your age and click the button:</p>
+    <input id="your-age" value="" />
+    <button onclick="ageFunction()">Give it a go</button>
+  <p id="ageFun"></p>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
+
+
+

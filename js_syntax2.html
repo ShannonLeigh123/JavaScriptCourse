@@ -1,0 +1,134 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="javaScript.css">
+  <script src="syntax.js" defer></script>
+  <title>JavaScript | Syntax</title>
+</head>
+<body class="js-statements">
+
+<div class="statements text-center">
+  <h1>JavaScript Statements</h1>
+  <p>A JavaScript <b>program</b> is a list of <b><i>statements</i></b> to be executed by a computer.</p>
+  <p id="state"></p>
+  <p id="state1"></p>
+  <p id="state2"></p>
+</div>
+
+<div class="break text-center">
+  <h1>Breaking the code line.</h1>
+  <p>The best place to break a code line is after an operator or a comma.</p>
+  <p id="break"></p>
+</div>
+
+<div class="code-blocks text-center">
+  <p>JavaScript code blocks are written between { and }</p>
+  <button type="button" onclick="codeBlocks()">Push it real Good</button>
+  <p id="code"></p>
+  <p id="block"></p>
+</div>
+
+<div class="variables text-center">
+  <h1>JavaScript Variables</h1>
+  <p>In this example, x, y, and z are variables.</p>
+  <button type="button" onclick="jsVariables()">Press the Button</button>
+  <p id="vars"></p>
+  </hr>
+  <p>These are const variables h, i, j.</p>
+  <p id="con-vars"></p>
+</div>
+
+<div class="datatypes text-center">
+  <p>Strings are written with quotes.</p>
+  <p>Numbers are written without quotes.</p>
+
+  <p id="types"></p>
+</div>
+
+<div class="redeclaring text-center">
+  <h1>Redeclaring a Variable  using var</h1>
+  <h4>var age = 12; { var age = 99;}</h4>
+  <p id="redeclare"></p>
+
+  <h2>Redeclaring a Variable Using let</h2>
+  <h4>let q = 10; {let q = 888888;}</h4>
+  <p id="redeclare-let"></p>
+
+  <h2>JavaScript let</h2>
+  <h4>Redeclaring a variable with <b>let</b>,</br>in another scope, or in another block, is allowed:</h4>
+  <p>let x = 2; {let x = 3;} {let x = 4;}</p>
+  <p id="scope"></p>
+
+  <h2>JavaScript Hoisting</h2>
+  <p>With <b>var</b>, you can use a variable before it is declared:</p>
+  <p>carName = "Volvo";</br>
+     document.getElementById("hoisting").innerHTML = carName;</br>
+     var carName;</p>
+  <p id="hoisting"></p>
+</div>
+
+<div class="js-hoisting text-center"</div>
+  <h2>JavaScript Hoisting</h2>
+  <p>With <b>let</b>, you cannot use a variable before it is declared.</p>
+  <p>try { </br>
+     carName = "Saab";</br>
+     let carName = "Volvo";}</br>
+     catch(err) {</br>
+     document.getElementById("demo").innerHTML = err;}</br></p>
+  <p id="lethoisting"></p>
+</div>
+
+<div class="const text-center">
+  <h2>JavaScript const</h2>
+  <p id="pi"></p>
+
+  <h2>Constant Arrays</h2>
+  <p>You can <strong>change</strong> the elements of a constant array.</p>
+  <p id="const-array"></p>
+
+  <h2>Constant Objects</h2>
+  <p>Declaring a constant object does NOT make the objects properties unchangeable:</p>
+  <p id="const-objects"></p>
+
+  <h2>JavaScript const variables has block scope</h2>
+  <p>The last value assigned to the same const value will be used/displayed.</p>
+  <p id="demo"></p>
+</div>
+
+<div class="operators text-center">
+  <h1>JavaScript Operators</h1>
+  <h2>The <i>typeof</i> Operator</h2>
+  <p>The <i>typeof</i> operator returns the type of a variable or an expression.</p>
+  <p id="oper"></p>
+</div>
+
+<div class="strings text-center">
+  <h1>JavaScript Data Types</h1>
+  <h2>JavaScript Strings</h2>
+  <p>Strings are written with quotes. You can use single or double quotes:</p>
+  <p id="str"></p>
+
+  <h1>JavaScript Boolean</h1>
+  <h2>Use Case: Equality</h2>
+  <p id="bool1"></p>
+  <p id="bool2"></p>
+  <p id="bool3"></p>
+  <p id="bool4"></p>
+
+  <h1>JavaScript Datatypes</h1>
+  <p>An empty string has both a legal value and a type:</p>
+  <p id="demo4"></p>
+</div>
+
+
+
+
+
+</body>
+</html>
+
+

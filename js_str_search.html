@@ -1,0 +1,177 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="javaScript.css">
+  <script src="https://kit.fontawesome.com/9d00643829.js" crossorigin="anonymous"></script>
+  <script src="js_str_search.js" defer></script>
+  <title>JavaScript | String Search</title>
+</head>
+<body class="js_str_search_page">
+
+<div class="heading">
+    <p class="display-3 text-center text-white">JavaScript String Search</p>
+</div>
+
+<div class="container-fluid d-flex pt-3 pb-3 my-3 border-5 border-dark str-search1">
+    <div class="container-sm pt-3 pb-3 border border-3 border-dark  mx-2 strser1">
+        <h1>JavaScript String indexOf()</h1>
+        <p>The indexOf() method returns the index (position) of the first occurrence of a string in a string, or it returns -1 if the string is not found:</p>
+        <button type="button" onclick="indexOfFunction()" class="btn btn-lg btn-light border-5 border-dark my-3">Press Button</button>
+        <p id="ss1" class="mth2">let text1 = "Please locate where 'locate' occurs!";
+                    let index1  = text1.indexOf("locate");</p>
+        <button type="button" onclick="resetIndexOfFunction()" class="btn btn-sm btn-info border-5 border-dark my-3">Reset</button>
+        <p class="text-primary"><i><b>Both indexOf(), and lastIndexOf() return -1 if the text is not found.</b></i></p>
+        <p class="text-primary"><i><b>Both methods accept a second parameter as the starting position for the search</b></i></p>
+    </div>
+
+    <div class="container-sm pt-3 pb-3 border border-3 border-light mx-2 strser1">
+        <h1>JavaScript String lastIndexOf()</h1>
+        <p>The lastIndexOf() method returns the index of the last occurrence of a specified text in a string:</p>
+        <button type="button" onclick="lastIndexOfFunction()" class="btn btn-lg btn-light border-5 border-dark my-3">Press Button</button>
+        <p id="ss2" class="mth2">let text2 = "Please tell me the point of all this";
+                    let index2 = text2.lastIndexOf("point");
+                    document.getElementById("ss2").innerHTML = index2;</p>
+        <button type="button" onclick="resetLastInderOfFunction()" class="btn btn-sm btn-info border-5 border-dark my-3">Reset</button>
+        <p class="text-primary"><i><b>The lastIndexOf() methods searches backwards (from the end to the beginning), meaning:
+                                      if the second parameter is 15, the search starts at position 15, and searches to the beginning of the string.</b></i></p>
+        <button type="button" onclick="lastFunction()" class="btn btn-light border-5 border-dark my-3">Press Button</button>                              
+        <p id="lin" class="mth2">let text3 = "Did you take the cat out of the mailbox?"
+                    let index3 = text3.lastIndexOf("cat");
+                    document.getElementById("lin").innerHTML = index3;</p>
+        <button type="button" onclick="resetLastFunction()" class="btn btn-info border-5 border-dark my-3">Reset</button>
+    </div>
+
+    <div class="container-sm pt-3 pb-3 border border-3 border-dark mx-2 strser1">
+        <h1>JavaScript String search()</h1>
+        <p>The search() method searches a string for a string (or a regular expression) and returns the position of the match</p>
+        <button type="button" onclick="searchFunction()" class="btn btn-lg btn-light border-5 border-dark my-3">Press Button</button>
+        <p id="ss3" class="mth2">let text = "Please locate where 'locate' occurs!";
+                    text.search("locate");</p>
+        <button type="button" onclick="resetSearchFunction()" class="btn btn-sm border-5 border-dark btn-info my-3">Reset</button>
+
+        <h3>Using Regular Expression</h3>
+        <p>Return the position of the first occurrence of a regular expression:</p>
+        <button type="button" onclick="regExFunction()" class="btn btn-primary border-5 border-dark my-3">Press It!</button>
+        <p id="regEx" class="mth2">let text = "Please locate where 'locate' occurs!";
+                                   let index = text.search(/locate/);</p>
+        <button type="button" onclick="resetRexExFunction()" class="btn btn-info border-5 border-dark my-3">Reset</button>
+    </div>
+
+    <div class="container-sm pt-3 pb-3 border border-3 border-light mx-2 strser1">
+        <h1>JavaScript String match()</h1>
+        <p>The match() method returns an array containing the results of matching a string against a string (or a regular expression).</p>
+        <button type="button" onclick="matchFunction()" class="btn btn-lg btn-light border-5 border-dark my-3">Press Button</button>
+        <p id="ss4" class="mth2">    let text4 = "The rain in SPAIN mainly falls in the plain";
+                                     const arr4 = text4.match("ain");
+                                    document.getElementById("ss4").innerHTML = arr4.length + " " + arr4;</p>
+        <button type="button" onclick="resetMatchFunction()" class="btn btn-sm border-5 border-dark btn-info my-3">Reset</button>
+
+        <h3>Match with RegExpression /</h3>
+        <button type="button" onclick="matchGRegFunction()" class="btn btn-success border-5 border-light my-3">Click Button</button>
+        <p id="ss44" class="mth2">let text = "The rain in SPAIN stays mainly in the plain"; 
+                                  const myArr = text.match(/ain/g);
+                                  document.getElementById("demo").innerHTML = myArr.length + " " + myArr;</p>
+        <button type="button" onclick="resetMatchGRegFunction()" class="btn btn-info border-5 border-light my-3">Press It</button>
+        
+    </div>
+</div>
+
+
+<div class="container-fluid d-flex pt-3 pb-3 my-3 border-5 border-dark str-search2">
+    <div class="container-sm pt-3 pb-3 border border-3 border-dark  mx-2 strser2">
+        <h1>JavaScript String matchAll()</h1>
+        <p>The matchAll() method returns an iterator containing the results of matching a string against a string (or a regular expression).</p>
+        <button type="button" onclick="matchAllFunction()" class="btn btn-lg btn-light border-5 border-dark my-3">Press Button</button>
+        <p id="ss5" class="mth2">let text55 = "I adore my Cats. They can be real Cats,  little shitheads Cats sometimes";
+                                 const iterator = text55.matchAll("Cats");</p>
+        <button type="button" onclick="resetMatchAllFunction()" class="btn btn-sm border-5 border-dark my-3">Reset</button>
+
+    </div>
+
+    <div class="container-sm pt-3 pb-3 border border-3 border-light mx-2 strser2">
+        <h1>The matchAll(/Cats/g) Method</h1>
+        <p>If the parameter is a regular expression, the global flag (g) must be set, otherwise a TypeError is thrown.</p>
+        <p>If you want to search case insensitive, the insensitive flag (i) must be set</p>
+        <button type="button" onclick="regExMatchFunction()" class="btn btn-lg btn-light border-5 border-dark my-3">Press Button</button>
+        <p id="ss6" class="mth2">let text66 = "I love Cats. Cats Cats Cats and some more damn Cats.";
+                    const iterator1 = text66.matchAll(/Cats/g);</p>
+        <button type="button" onclick="resetRegExMatchFunction()" class="btn btn-sm border-5 border-dark my-3">Reset</button>
+
+    </div>
+
+    <div class="container-sm pt-3 pb-3 border border-3 border-dark mx-2 strser2">
+        <h1>JavaScript String includes()</h1>
+        <p>The includes() method returns true if a string contains a specified value.</p>
+        <p>Otherwise it returns false.</p>
+        <button type="button" onclick="includesFunction()" class="btn btn-lg  btn-light border-5 border-dark my-3">Press Button</button>
+        <p id="ss7" class="mth2">let text = "Hello whoever, welcome to the universe.";
+                                 document.getElementById("demo").innerHTML = text.includes("whoever");</p>
+        <button type="button" onclick="resetIcludesFunction()" class="btn btn-sm border-5 border-dark my-3">Reset</button>
+    </div>
+
+    <div class="container-sm pt-3 pb-3 border border-3 border-light mx-2 strser2">
+        <h1>The includes() Method</h1>
+        <p>Check if a string includes "world" starting from position 12:</p>
+        <button type="button" onclick="startIncludeFunction()" class="btn btn-lg btn-light border-5 border-dark my-3">Press Button</button>
+        <p id="ss8" class="mth2">let text = "Hello world, welcome to the universe.";
+                                 document.getElementById("demo").innerHTML = text.includes("world", 12);</p>
+        <button type="button" onclick="resetStartIncludeFunction()" class="btn btn-sm border-5 border-dark my-3">Reset</button>
+    </div>
+
+</div>
+
+<div class="container-fluid d-flex pt-3 pb-3 my-3 border-5 border-dark str-search2">
+    <div class="container-sm pt-3 pb-3 border border-3 border-light mx-2 strser2">
+        <h1>JavaScript String startsWith()</h1>
+        <p>startsWith() is case sensitive. A start position for the search can be specified.</p>
+        <p>Ex: text.startsWith("world", 5)</p>
+        <p>The startsWith() method returns true if a string begins with a specified value.</p>
+        <button type="button" onclick="startsWithFunction()" class="btn btn-lg btn-light border-dark border-5 my-3">Press Button</button>
+        <p id="ss9" class="mth2">let text99 = "Hello world, welcome the fucking universe weirdo";
+                                 document.getElementById("ss9").innerHTML = text99.startsWith("Hello");</p>
+        <button type="button" onclick="resetStarsWithFunction()" class="btn btn-sm border-5 border-dark my-3">Reset</button>
+    </div>
+
+    <div class="container-sm pt-3 pb-3 border border-3 border-light mx-2 strser2">
+        <h1>JavaScript String endsWith()</h1>
+        <p>endsWith() is case sensitive.</p>
+        <p>The endsWith() method returns true if a string ends with a specified value.</p>
+        <button type="button" onclick="endsWithFunction()" class="btn btn-lg btn-light border-dark border-5 my-3">Press Button</button>
+        <p id="ss10" class="mth2">let text100 = "Hello world, welcome the fucking universe weirdo";
+                                  document.getElementById("ss10").innerHTML = text100.endsWith("weido");</p>
+        <button type="button" onclick="resetEndsWithFunction()" class="btn btn-sm border-5 border-dark my-3">Reset</button>
+    </div>
+
+    <div class="container-sm pt-3 pb-3 border border-3 border-light mx-2 strser2">
+        <h1>JavaScript String Reference</h1>
+        <p>Revised July 2025</p>
+        <button type="button" onclick="listStringReference()" class="btn btn-lg btn-light border-dark border-5 my-3">Press Button</button>
+        <p id="ss11" class="mth2">Complete String Reference</p>
+        <button type="button" onclick="resetListStringReference()" class="btn btn-sm border-5 border-dark my-3">Reset</button>
+    </div>
+
+    <div class="container-sm pt-3 pb-3 border border-3 border-light mx-2 strser2">
+        <h1></h1>
+        <p></p>
+        <button type="button" onclick="()" class="btn btn-lg btn-light border-dark my-3 border-5">Press Button</button>
+        <p id="ss12" class="mth2"></p>
+        <button type="button" onclick="reset()" class="btn btn-sm border-5 border-dark my-3">Reset</button>
+    </div>
+
+</div>
+
+
+
+
+<div class="container-md">
+    <a  href="js_numbers.html" target="_blank" class="btn btn-lg btn-info border-5 border-dark my-3">Next Page</a>
+</div>
+
+
+</body>
+</html>
+

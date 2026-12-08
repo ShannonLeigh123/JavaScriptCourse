@@ -1,0 +1,164 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="javaScript.css">
+  <script src="if_conditions.js" defer></script>
+  <title>JavaScript |If Conditions</title>
+</head>
+<body class="if-conditions">
+
+<div class="container-sm pt-3 pb-5 ifconditions">
+  <div class="d-inline-flex bg-secondary text white">
+    <div class="p-2">
+      <h1 class="display-1">JavaScript if<h1>
+      <p>Display "Good day!" if the hour is less than 18:00</p>
+      <em><p id="demo1">Good Evening!</p></em>
+    </div>
+    <div class="p-2">
+    <h1>JavaScript if</h1>
+    <em><p id="demo"></p></em>
+    </div>
+  </div>
+</div>
+
+<div class="container-sm text-center pt-3 pb-5 nested">
+  <h1>JavaScript Nested if</h1>
+  <em><p id="demo3"></p></em>
+
+  <h2>Logical AND operator</h2>
+  <em><p id="demo4"></p></em>
+
+  <div class=" container-sm my-5 border border-5 border-danger">
+  <h1>JavaScript if .. else</h1>
+  <p>A time-based greeting:</p>
+  <em><p id="demo5"></p></em>
+  </div>
+
+  <h2>JavaScript if.. else if ..else</h2>
+  <p>A time-based greeting:</p>
+  <em><p id="demo6"></p></em>
+
+  <h2 class="display-3">JavaScript Math.random()</h2>
+  <em><p id="demo7"></p></em>
+</div>
+
+<div class="container-sm text-center text-white bg-dark pt-3 ternary">
+  <div class="d-flex bg-primary">
+    <div class="tern1">
+      <h1 class="display-2">JavaScript Ternary Operator</h1>
+      <em><p id="demo8"></p></em>
+    </div>
+    <div class="tern1">
+      <h1>JavaScript Ternary Operator</h1>
+      <em><p id="demo9"></p></em>
+    </div>
+  </div>
+</div>
+
+<div class="container-sm text-center pt-3 mb-5 switch">
+  <h1>JavaScript Control Flow</h1>
+  <h2>The Switch Statement</h2>
+  <p>Using the keywords, case and break, instead of multiple if / else statements.</p>
+  <em><p id="demo10"></p></em>
+
+  <h1>JavaScript switch Controls</h1>
+  <h2>The default Keyword</h2>
+  <p>It acts as a fallback (like<code> else</code> or <code>finally</code> in Python)</p>
+  <em><p id="demo11"></p></em>
+
+  <h2>Common Code Blocks</h2>
+  <p>In this example, case 4 and 5 share the same code block, and 0 and 6 share another code block:</p>
+  <em><p id="demo12"></p></em>
+
+  <h1>JavaScript switch Control</h1>
+  <h3>Strict comparison (===). Value and Type must match</h3>
+  <p>In this example there is no match for x:</p>
+  <em><p id="demo13"></p></em>
+
+  <h1>JavaScript Boolean</h1>
+  <h2>Use Case: if .. else</h2>
+  <button type="button" onclick="booleanFunction()">Press the Button</button>
+  <em><p id="demo14"></p></em>
+
+</div>
+
+<div class="container-sm text-center pt-5 pb-5 my-5 border border-5 border-primary while-loop">
+<!-- m = margin y = y axis top/bottom  -->
+  <h1>JavaScript Boolean</h1>
+  <h2>Use Case: While Loop</h2>
+  <em><p id="demo15"></p></em>
+
+  <h2>Display the value of Boolean(10 > 9):</h2>
+  <em><p id="demo16"></p></em>
+  <em><p id="demo17"></p></em>
+
+  <h2>Everything With a 'Value' is True</h2>
+  <em><p id="demo18"></p></em>
+
+  <h2>Everything Without a 'Value' is False</h2>
+  <div class="container-sm code-ex">
+  <code>
+  <h3>let zero = 0;<br>
+      let empStr = "";<br>
+      let nullVal = null;<br>
+      let falseVal = false;<br>
+      let undefinedVal = undefined;<br>
+      let nan = 10 / "Hello";<br></h3>
+  </code>
+  </div>
+  <em><p id="demo19"></p></em>
+
+  <h2 class="text-white border border-5 pt-5 pb-5">Booleans and Boolean objects cannot be safely compared:</h2>
+  <h3>Code:<br>
+  <code>
+  let xxx = false;<br>
+  let yyy = new Boolean(false);<br>
+  document.getElementById("demo20").innerHTML = typeof xxx + "<br>" + typeof yyy;<br>
+  document.getElementById("demo21").innerHTML = (xxx===yyy);</code>
+  <p id="demo20" class="text-white"></p>
+  <p id="demo21" class="text-white"></p>
+
+</div>
+
+
+<div class="container-sm text-center bg-light text-dark border border-5 border-primary pt-3">
+  <h1>JavaScript Logical Operators</h1>
+  <h2>The && (AND) Operator</h2>
+  <p>The && operator returns true if both expressions are true, otherwise false:</p>
+  <p id="demo22"></p>
+
+  <h2>The || (OR) Operator</h2>
+  <p>The || operator returns true if one or both expressions are true, otherwise false:</p>
+  <p id="demo23"></p>
+
+  <h2>The ! (NOT) Operator</h2>
+  <p id="demo24"></p>
+  <p id="demo25"></p>
+
+  <h2>The ?? Operator</h2>
+  <p>The ?? operator returns the right operand when the left operand is nullish (null or undefined), otherwise it returns the left operand.</p>
+  <p id="demo26"></p>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
+
+
+
