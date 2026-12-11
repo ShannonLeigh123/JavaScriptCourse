@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-  <link rel="stylesheet" href="javaScript.css">
+  <link rel="stylesheet" href="css/javaScript.css">
+  
   <script src="https://kit.fontawesome.com/9d00643829.js" crossorigin="anonymous"></script>
-  <script src="js_numbers.js" defer></script>
+  <script src="js/js_numbers.js" defer></script>
   <title>JavaScript | Numbers</title>
 </head>
 <body class="js-numbers-page">
@@ -18,55 +19,443 @@
     <p class="display-5 text-cener text-white">Numbers can be written with or without decimals.</p>
 </div>
 
-<div class="container-fluid d-flex p-2  numbers">
-    <div class="container-sm p-4 mx-3 border border-3 border-light num1">
+<div class="container-fluid pt-3 pb-3 my-3 numbers2">
+  <div class="row g-3">
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 border-light num2">
         <h1>JavaScript Numbers</h1>
           <button type="button" onclick="numberFunction()" class="btn btn-lg btn-primary  border-3 border-light my-3">Press</button>
-        <p id="num1" class="num1">let x = 3.14;<br>
-                                  let y = 3;<br>
+        <p id="num1" class="num1">let x = 3.14;
+                                  let y = 3;
                                   document.getElementById("num1").innerHTML = x + "<br>" + y;</p>
           <button type="button" onclick="resetNumberFunction()" class="btn btn-sm btn-dark border-light border-3 my-3">Reset</button>
+     
     </div>
 
-    <div class="container-sm p-4 mx-3 border border-3 border-light num1">
+   <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 border-light num2"> 
         <h1>JavaScript Numbers</h1>
         <p>Extra large or extra small numbers can be written with scientific (exponent) notation</p>
         <button type="button" onclick="expoFunction()" class="btn btn-lg btn-primary  border-3 border-light my-3">Press</button>
-        <p id="num2" class="num1">let a = 123e5;<br>
-                                  let b = 123e-5;<br>
+        <p id="num2" class="num1">let a = 123e5;
+                                  let b = 123e-5;
                                   document.getElementById("num2").innerHTML = a + "<br>" + b;</p>
         <button type="button" onclick="resetExpoFunction()" class="btn btn-sm btn-dark border-light border-3 my-3">Reset</button>
+      
     </div>
 
-    <div class="container-sm p-4 mx-3 border border-3 border-light num1">
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 border-light num2">
         <h1>Integer Precision</h1>
         <p>Integers (numbers without a period or exponent notation) are accurate up to 15 digits</p>
         <button type="button" onclick="integerPrecisionFunction()" class="btn btn-lg btn-primary  border-3 border-light my-3">Press</button>
-        <p id="num3" class="num1">let d = 99999999999999;<br>
-                                  let e = 9999999999999999;<br>
+        <p id="num3" class="num1">let d = 99999999999999;
+                                  let e = 9999999999999999;
                                   document.getElementById("num3").innerHTML = "Accurate: " + d + "<br>Inaccurate: " + e;</p>
         <button type="button" onclick="resetIntegerPrecisionFunction()" class="btn btn-sm btn-dark border-light border-3 my-3">Reset</button>
+      
     </div>
 
-    <div class="container-sm p-4 mx-3 border border-3 border-light num1">
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 border-light num2">
         <h1>Floating Precision</h1>
         <p>The maximum number of decimals is 17.</p>
         <p>It's not always accutate.</p>
         <button type="button" onclick="floatingPrecisionFunction()" class="btn btn-lg btn-primary  border-3 border-light my-3">Press</button>
-        <p id="num4" class="num1">let f = 0.2 + 0.1;<br>
+        <p id="num4" class="num1">let f = 0.2 + 0.1;
                                   document.getElementById("demo").innerHTML = "0.2 + 0.1 = " + f;</p>                
         <button type="button" onclick="resetFloatingPrecisionFunction()" class="btn btn-sm btn-dark border-light border-3 my-3">Reset</button>
-    </div>
-
+      
+  </div>
 </div>
 
+<div class="container-fluid pt-3 pb-3 my-3 numbers2">
+  <div class="row g-3">
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 border-light num2">
+        <h1>JavaScript Numbers</h1>
+        <p>If you add two numbers, the result will be a number:</p>
+        <button type="button" onclick="addingNumbers()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+        <p id="num5" class="num1">let g = 10;
+                                  let h = 20;
+                                  let i = g + h;
+                                  document.getElementById("num5").innerHTML = "10 + 20 = " + i;</p>
+        <button type="button" onclick="resetAddingNumbers()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+        <p class="text-primary"><i><b></b></i></p>
+        <p class="text-primary"><i><b></b></i></p>
+    </div>
+
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 border-light num2">
+        <h1>JavaScript Strings</h1>
+        <p>If you add two strings, the result will be a string concatenation:</p>
+        <button type="button" onclick="addingStrings()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+        <p id="num6" class="num1">let j = "10";
+                                  let k = "20";
+                                  let l = j + k;
+                                  document.getElementById("num6").innerHTML = "10 + 20 = " + l;</p>
+        <button type="button" onclick="resetAddingStrings()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+        <p class="text-primary"><i><b>If you add a number and a string, the result will be a string concatenation.</b></i></p>
+        <p class="text-primary"><i><b></b></i></p>
+    </div>
+
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 border-light num2">
+        <h1>Number Strings</h1>
+        <p>Number strings are concatenated when added together:</p>
+          <img src="images/num_concat.png" class="img-fluid" alt="Responsive image">
+        <button type="button" onclick="numberStrings()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+        <p id="num7" class="num1">let m = 10;
+                                  let n = 20;
+                                  let o = "30";
+                                  let result = m + n + o;
+                                  document.getElementById("num7").innerHTML = result;</p>
+        <button type="button" onclick="resetNumberStrings()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+        <p class="text-info"><i><b>A common mistake is to expect this result to be 102030</b></i></p>
+        <p class="text-info"><i><b>JavaScript will NOT convert strings to numbers when adding</b></i></p>
+    </div>
+
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 border-light num2">
+        <h1>String to Number</h1>
+        <p>JavaScript will try to convert strings to numbers when dividing:</p>
+        <button type="button" onclick="stringToNumber()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+        <p id="num8" class="num1">let p = "100";
+                                  let q = "10";
+                                  let r = p / q;
+                                  document.getElementById("num8").innerHTML = "100 / 10 = " + r;</p>
+        <button type="button" onclick="resetStringToNumber()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+        <p class="text-primary"><i><b>JavaScript will try to convert strings to numbers when subtracting</b></i></p>
+        <p class="text-primary"><i><b>JavaScript will try to convert strings to numbers when multiplying</b></i></p>
+    </div>
+
+  </div>
+</div>
+
+<div class="container-fluid pt-3 pb-3 my-3">
+  <div class="row g-3">
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 border-light num2">
+        <h1>NaN - Not a Number</h1>
+        <p>NaN is a JavaScript reserved word indicating that a number is not a legal number.</p>
+        <button type="button" onclick="nanFunction()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+        <p id="num9" class="num1">let s = 100 / "Apple";<br>
+                                  document.getElementById("num9").innerHTML = s;</p>
+        <button type="button" onclick="resetNanFunction()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+        <p class="text-info"><i><b>NaN is a number: "typeof NaN" returns "number"</b></i></p>
+        <p class="text-info"><i><b>However, if the string is numeric, the result will be a number:</b></i></p>
+    </div>
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 border-light num2">
+        <h1>isNaN() Function</h1>
+        <p>You can use the global JavaScript function isNaN() to find out if a value is not a number:</p>
+        <button type="button" onclick="isNaNFunction()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+        <p id="num10" class="num1">let t = isNaN("Hello");<br>
+                                  document.getElementById("num10").innerHTML = t;</p>
+        <button type="button" onclick="resetIsNaNFunction()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+    </div>
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 border-light num2">
+        <h1>Infinity</h1>
+        <p>Infinity (or -Infinity) is the value JavaScript will return if you calculate a number outside the largest possible number.</p>
+        <button type="button" onclick="infinityFunction()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+        <p id="num11" class="num1">let u = 2;
+                                   let text11 = "";
+                                   while (u != Infinity) {
+                                   u = u * u;
+                                   text11 += u + "<br>";
+              }
+            document.getElementById("num11").innerHTML = text11;</p>
+        <button type="button" onclick="resetInfinityFunction()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+        <p class="text-info"><i><b>Division by 0 (zero) also generates Infinity</b></i></p>
+        <p class="text-info"><i><b>Infinity is a number: <code>typeof Infinity</code> returns "number"</b></i></p>
+    </div>
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 border-light num2">
+        <h1>Hexadecimal</h1>
+        <p>JavaScript also supports hexadecimal (base 16) numbers.</p>
+        <button type="button" onclick="hexadecimalFunction()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+        <p id="num12" class="num1">let hex = 0xFF;
+                                   document.getElementById("num12").innerHTML = hex;</p>
+        <button type="button" onclick="resetHexadecimalFunction()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+    </div>
+
+  </div>
+</div>
+
+<div class="container-fluid text-center border border-5 border-light">
+    <img src="images/base.png" class="img-fluid border border-3 border-info" alt="Responsive image">
+</div>
+
+<div class="container-fluid pt-3 pb-3 my-3 ">
+  <div class="row g-3">
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 border-light num2">
+        <h1>JavaScript Numbers</h1>>
+        <p>The toString() method can output numbers from base 2 to 36:</p>
+        <button type="button" onclick="outputBaseNumbers()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+        <p id="num13" class="num1">let xx = 32;
+                                   document.getElementById("num13").innerHTML = "Decimal 32 = " + "<br><br>" + 
+
+                                   "Hexatrigesimal (base 36): " + xx.toString(36) + "<br>" +
+                                   "Duotrigesimal (base 32): " + xx.toString(32) + "<br>" +
+                                   "Hexadecimal (base 16): " + xx.toString(16) + "<br>" +
+                                    "Duodecimal (base 12): " + xx.toString(12) + "<br>" +
+                                    "Decimal (base 10): " + xx.toString(10) + "<br>" +
+                                    "Octal (base 8): " + xx.toString(8) + "<br>" +
+                                    "Binary (base 2): " + xx.toString(2);
+        </p>
+        <button type="button" onclick="resetOutputBaseNumbers()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+        <p class="text-info"><i><b></b></i></p>     
+    </div>
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 border-light num2">
+        <h1>JavaScript Numbers as Objects</h1>>
+        <p>Normally JS treats numbers as primitive values (immutable). However, you can create a number object using the Number constructor:</p>
+        <button type="button" onclick="numberObjectFunction()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+        <p id="num14" class="num1">let numx = 456; let numy = new Number(456);  document.getElementById("num14").innerHTML = typeof numx + "<br>" + typeof numy; console.log(numx === numy);</p>
+        <button type="button" onclick="resetNumberObjectFunction()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+        <p class="text-info"><i><b></b></i></p>     
+    </div>
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 border-light num2">
+        <h1>JavaScript Number Methods</h1>
+        <h3>Basic Methods</h3>
+          <img src="images/basic_methods.png" class="img-fluid" alt="Responsive image">
+        <button type="button" onclick="toStringMethod()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+        <p id="num15" class="num1">let nm1 = 123;
+                                   document.getElementById("demo").innerHTML =
+                                   nm1.toString() + "<br>" +
+                                   (123).toString() + "<br>" +
+                                   (100 + 23).toString();</p>
+        <button type="button" onclick="resetToStringMethod()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+        <p class="text-info"><i><b>The toString() method returns a number as a string</b></i></p>
+        <p class="text-info"><i><b>All number methods can be used on any type of numbers (literals, variables, or expressions)</b></i></p>
+    </div>
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 border-light num2">
+        <h1>JavaScript Number Methods</h1>
+        <h3>Static Methods</h3>
+            <img src="images/static_methods.png" class="img-fluid" alt="Responsive image">
+        <button type="button" onclick="isIntegerMethod()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+        <p id="num16" class="num1"> document.getElementById("num16").innerHTML = Number.isInteger(10) + "<br>" + Number.isInteger(10.5);</p>
+        <button type="button" onclick="resetIsIntegerMethod()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+        <p class="text-info"><i><b>The Number.isInteger() method returns true if the argument is an integer</b></i></p>     
+    </div>
+
+  </div>
+</div>
+
+<div class="container-fluid pt-3 pb-3 my-3  number-methods">
+  <div class="row g-3">
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 border-dark num2">
+        <h1>JavaScript Numbers</h1>
+        <p>The toFixed() Method</p>
+        <button type="button" onclick="toFixedMethod()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+        <p id="num17" class="num1"> document.getElementById("num17").innerHTML =
+                                   nm2.toFixed(0) + "<br>" +
+                                   nm2.toFixed(2) + "<br>" +
+                                   nm2.toFixed(4) + "<br>" +
+                                   nm2.toFixed(6);   </p>
+        <button type="button" onclick="resetToFixedMethod()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+        <p class="text-info"><i><b>The toFixed() is perfect for working with money.</b></i></p>
+    </div>
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 border-dark num2">
+        <h1>JavaScript Numbers</h1>
+        <p>The toPrecision() Method</p>
+        <button type="button" onclick="toPrecisionMethod()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+        <p id="num18" class="num1">let nm3 = 9.656;
+                                   document.getElementById("num18").innerHTML =
+                                   nm3.toPrecision() + "<br>" +
+                                   nm3.toPrecision(2) + "<br>" +
+                                   nm3.toPrecision(4) + "<br>" +
+                                   nm3.toPrecision(6);</p>
+        <button type="button" onclick="resetToPrecisionMethod()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+        <p class="text-info"><i><b>toPrecision() returns a string, with a number written with a specified length</b></i></p> 
+    </div>
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 border-dark num2">
+        <h1>JavaScript Numbers</h1>
+        <p>The toExponential() Method</p>
+        <button type="button" onclick="toExponentialMethod()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+        <p id="num19" class="num1">let nm4 = 9.656;
+                                   document.getElementById("num19").innerHTML =
+                                   nm4.toExponential() + "<br>" +
+                                   nm4.toExponential(2) + "<br>" +
+                                   nm4.toExponential(4) + "<br>" +
+                                   nm4.toExponential(6); </p>
+        <button type="button" onclick="resetToExponentialMethod()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+        <p class="text-info"><i><b>toExponential() returns a string, with a number written in exponential notation</b></i></p>
+    </div>
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 border-dark num2">
+        <h1>JavaScript Numbers</h1>
+        <p>The valueOf() Method</p>
+        <button type="button" onclick="valueOfMethod()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+        <p id="num20" class="num1">let nm5 = new Number(123);
+                                   document.getElementById("num20").innerHTML = nm5.valueOf();</p>
+        <button type="button" onclick="resetValueOfMethod()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+        <p class="text-info"><i><b>valueOf() returns the primitive value of a Number object</b></i></p>
+    </div>
+  </div>
+</div>
+
+<div>
+    <h1 class="display-3 text-center text-white">Converting Variables to Numbers</h1>
+</div>
+
+<div class="container-fluid pt-3 pb-3 my-3  number-methods">
+  <div class="row g-3">
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 num3">
+        <h1>The Number() Method</h1>
+        <p>Number()	Returns a number converted from its argument.</p>
+        <button type="button" onclick="numberMethodFunction()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+        <p id="num21" class="num1">document.getElementById("num21").innerHTML =
+                                      Number(true) + "<br>" +
+                                      Number(false) + "<br>" +
+                                      Number("10") + "<br>" +
+                                      Number("  10") + "<br>" +
+                                      Number("10  ") + "<br>" +     
+                                      Number(" 10  ") + "<br>" +
+                                      Number("10.72") + "<br>" +
+                                      Number("10,66") + "<br>" +
+                                      Number("10 66") + "<br>" +
+                                      Number("Percy");
+        </p>
+        <button type="button" onclick="resetNumberMethodFunction()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+        <p class="text-info fw-bold bg-light"><i><b>The Number() method can be used to convert JavaScript variables to numbers</b></i></p>
+        <p class="text-info fw-bold bg-light"><i><b>Number() can also convert a date to a number.<br><code>let x = new Date("1970-01-01");</code></b></i></p>
+    </div>
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 num3">
+        <h1>The parseInt() Method</h1>
+        <p>parseInt() Parses a string and returns a whole number.</p>
+        <button type="button" onclick="parseIntMethodFunction()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+        <p id="num22" class="num1">document.getElementById("num22").innerHTML =
+                                      parseInt("10") + "<br>" +
+                                      parseInt("10.33") + "<br>" +
+                                      parseInt("10 20 30") + "<br>" +
+                                      parseInt("10 years") + "<br>" +
+                                      parseInt("years 10");</p>
+        <button type="button" onclick="resetparseIntMethodFunction()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+        <p class="text-info fw-bold bg-light"><i><b>The parseInt() method can be used to convert a string to an integer</b></i></p> 
+    </div>
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 num3">
+        <h1>The parseFloat() Method</h1>
+        <p>parseFloat()	Parses a string and returns a number.</p>
+        <button type="button" onclick="parseFloatMethodFunction()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+        <p id="num23" class="num1">document.getElementById("demo").innerHTML = 
+                                    parseFloat("10") + "<br>" +
+                                    parseFloat("10.33") + "<br>" +
+                                    parseFloat("10 6") + "<br>" +  
+                                    parseFloat("10 years") + "<br>" +
+                                    parseFloat("years 10");</p>
+        <button type="button" onclick="resetparseFloatMethodFunction()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+        <p class="text-info fw-bold bg-light"><i><b>The parseFloat() method can be used to convert a string to a floating-point number</b></i></p> 
+    </div>
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 num3">
+        <h1>The Number.isInteger() Method</h1>
+        <p>The Number.isInteger() method returns true if the argument is an integer</p>
+        <button type="button" onclick="NumberisIntegerMethodFunction()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+        <p id="num24" class="num1">document.getElementById("num24").innerHTML =
+                                        Number.isInteger(10) + "<br>" +
+                                        Number.isInteger(10.5) + "<br>" +
+                                        Number.isInteger("10") + "<br>" +
+                                        Number.isInteger(true) + "<br>" +
+                                        Number.isInteger(false) + "<br>" +
+                                        Number.isInteger([1]) + "<br>" +
+                                        Number.isInteger([1, 2]) + "<br>" +
+                                        Number.isInteger({}) + "<br>" +
+                                        Number.isInteger(null) + "<br>" +
+                                        Number.isInteger(NaN) + "<br>" +
+                                        Number.isInteger(Infinity);</p>
+        <button type="button" onclick="resetNumberisIntegerMethodFunction()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+        <p class="text-info"><i><b></b></i></p> 
+    </div>
+  </div>
+</div>
+
+<div class="container-fluid text-center numPropsHeading">
+    <h2 class="display-3 text-center text-white">JavaScript Number Properties</h2>
+</div>
+
+<div class="container-fluid pt-3 pb-3 my-3  number-properties">
+  <div class="row g-3">
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 num4">
+        <h1>JavaScript Number Properties</h1>
+        <p>Number.MAX_VALUE	Returns the largest number possible in JavaScript</p>
+          <button type="button" onclick="maxValueFunction()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+        <p id="num25" class="num1">document.getElementById("num25").innerHTML = Number.MAX_VALUE;</p>
+          <button type="button" onclick="resetMaxValueFunction()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+        <p class="text-info"><i><b></b></i></p>
+    </div>
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 num4">
+        <h1>JavaScript Number Properties</h1>
+        <p>Number.MIN_VALUE	Returns the smallest number possible in JavaScript</p>
+          <button type="button" onclick="minValueFunction()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+        <p id="num26" class="num1">document.getElementById("num26").innerHTML = Number.MIN_VALUE;</p>
+          <button type="button" onclick="resetMinValueFunction()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+        <p class="text-info"><i><b></b></i></p>
+    </div>
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 num4">
+        <h1>JavaScript Number Properties</h1>
+        <p>Number.MIN_SAFE_INTEGER represents the minimum safe integer in JavaScript.</p>
+        <button type="button" onclick="minSafeIntegerFunction()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+        <p id="num27" class="num1">document.getElementById("num27").innerHTML = Number.MIN_SAFE_INTEGER;</p>
+        <button type="button" onclick="resetMinSafeIntegerFunction()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+        <p class="text-info"><i><b></b></i></p> 
+    </div>
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 num4">
+        <h1>JavaScript Number Properties</h1>
+        <p>Number.MAX_SAFE_INTEGER represents the maximum safe integer in JavaScript.</p>
+        <button type="button" onclick="maxSafeIntegerFunction()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+        <p id="num28" class="num1">document.getElementById("num28").innerHTML = Number.MAX_SAFE_INTEGER;</p>
+        <button type="button" onclick="resetMaxSafeIntegerFunction()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+        <p class="text-info"><i><b></b></i></p> 
+    </div>
+
+  </div>
+</div>
+
+<div class="container-fluid pt-3 pb-3 my-3  number-properties">
+  <div class="row g-3">
+
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 num4">
+        <h1>JavaScript Number Properties</h1>
+        <p>Number.POSITIVE_INFINITY	Represents infinity (returned on overflow)</p>
+          <button type="button" onclick="positiveInfinityFunction()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+        <p id="num29" class="num1">let x29 = Number.POSITIVE_INFINITY;
+                                   document.getElementById("num29").innerHTML = x29;</p>
+          <button type="button" onclick="resetPositiveInfinityFunction()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+        <p class="text-info"><i><b></b></i></p>
+    </div>
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 num4">
+        <h1>JavaScript Number Properties</h1>
+        <p>Number.NEGATIVE_INFINITY	Represents negative infinity (returned on overflow)</p>
+          <button type="button" onclick="negativeInfinityFunction()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+        <p id="num30" class="num1">let x30 = Number.NEGATIVE_INFINITY;
+                                   document.getElementById("num30").innerHTML = x30;</p>
+          <button type="button" onclick="resetNegativeInfinityFunction()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+        <p class="text-info"><i><b></b></i></p>
+    </div>
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 num4">
+        <h1>JavaScript Number Properties</h1>
+        <p>Number.NaN	Represents a "Not-a-Number" value</p>
+          <button type="button" onclick="nanPropertyFunction()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+        <p id="num31" class="num1">let x31 = Number.NaN;
+                                   document.getElementById("num31").innerHTML = x31;</p>
+          <button type="button" onclick="resetNanPropertyFunction()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+        <p class="text-info"><i><b></b></i></p>
+    </div>
+        <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 num4">
+        <h1>JavaScript Number Properties</h1>
+        <p>A number divided by a non-numeric string becomes NaN (Not a Number):</p>
+        <button type="button" onclick="nanProperty2Function()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+        <p id="num32" class="num1">let x32 = 100 / "Apple";
+                                   document.getElementById("num32").innerHTML = x32;</p>
+          <button type="button" onclick="resetNanProperty2Function()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
 
 
+  </div>
+</div>
+
+<div class="container-fluid pt-3 pb-3 my-3  number-bitwise-bigint">
+  <div class="row g-3">
+
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 num4">
+        <h1>JavaScript Bitwise Operators</h1>
+        <p>Bitwise operators treat their operands as a set of 32 bits (zeros and ones), rather than as decimal, hexadecimal, or octal numbers.</p>
+          <button type="button" onclick="bitwiseOperatorsFunction()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+        <p id="num33" class="num1">let x33 = 5 & 1;
+                                   document.getElementById("num33").innerHTML = x33;</p>
+          <button type="button" onclick="resetBitwiseOperatorsFunction()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+        <p class="text-info"><i><b></b></i></p>
+    </div>
 
 
-
-
-
+  </div>
+</div>
 
 
 

@@ -60,7 +60,7 @@ id {
 /* JavaScriptOutput page */
 .js-Output {
   background-color: #1616e9; /* Fallback cosmic blue */
-  background-image: url("images/elephantsoup.jpg");
+  background-image: url("../images/elephantsoup.jpg");
   padding: 10px;
   font-family: poppins, sans-serif;
 }
@@ -94,7 +94,7 @@ id {
 /* js_syntax page */
 .js-syntax {
   background-color: skyblue;
-  background-image: url("images/elephant.jpg");
+  background-image: url("../images/elephant.jpg");
   font-family: roboto, poppins, inter;
   font-weight: 900;
 
@@ -111,7 +111,7 @@ id {
 /* js-statements page */
 .js-statements {
   background-color: lightpink;
-  background-image: url("images/yuri_b-map-of-the-world.jpg");
+  background-image: url("../images/yuri_b-map-of-the-world.jpg");
   font-family: inter, poppins, sans-serif;
   font-weight: 900;
   padding: 2px;
@@ -169,7 +169,7 @@ id {
 /* java-operators-page.html */
 .java-operators-page {
   background-color: #669999;
-  background-image: url("images/ll24.png");
+  background-image: url("../images/ll24.png");
   font-family: roboto, "times new roman", sans-serif;
   font-weight: 900;
   padding: 4px;
@@ -194,7 +194,7 @@ id {
 }
 
 .multiplication, .increment {
-  background-image: url("images/susan-lu4esm-moon-5175691_1920.jpg");
+  background-image: url("../images/susan-lu4esm-moon-5175691_1920.jpg");
   border: 3px solid white;
   border-radius: 16px;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
@@ -202,7 +202,7 @@ id {
 }
 
 .string-operators {
-  background-image: url("images/elephantsoup.jpg");
+  background-image: url("../images/elephantsoup.jpg");
   border: 3px double #000000;
   border-radius: 16px;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
@@ -218,7 +218,7 @@ id {
 }
 
 .comparison {
-  background-image: url("images/elephant.jpg");
+  background-image: url("../images/elephant.jpg");
   color: darkblue;
   text-shadow:
     -1px -1px 0 lightblue,
@@ -276,7 +276,7 @@ id {
 
 /* if_conditions page */
 .if-conditions {
-  background-image: url("images/dimitrisvetsikas1969-waves.jpg");
+  background-image: url("../images/dimitrisvetsikas1969-waves.jpg");
   font-weight: 900;
   font-family: poppins;
   padding: 10px;
@@ -284,7 +284,7 @@ id {
 
 .ifconditions {
   background-color: #0066ff;
-  background-image: url("images/dimitrisvetsikas1969-waves.jpg");
+  background-image: url("../images/dimitrisvetsikas1969-waves.jpg");
   padding: 8px;
   border: 2px dotted #000066;
   border-radius: 12px;
@@ -301,7 +301,7 @@ id {
 .ifconditions:hover, .nested:hover {
   transform: scale(1.09); /* Makes the photo 9% bigger */
   box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3); /* Adds a floating shadow */
-  background-image: url("images/elephant.jpg");
+  background-image: url("../images/elephant.jpg");
   color: black;
 }
 
@@ -323,7 +323,7 @@ id {
 }
 
 .switch {
-  background: url("images/ll30.jpg");
+  background: url("../images/ll30.jpg");
   border: 2px solid darkblue;
   border-radius: 14px;
   padding: 12px;
@@ -331,7 +331,7 @@ id {
 }
 
 .switch:hover {
-  background: url("images/elephantsoup.jpg");
+  background: url("../images/elephantsoup.jpg");
   box-shadow: 0 15px 30px rgb(0 0 0 / 0.3); /* Adds a floating shadow */
   transform: scale(1.09); /* Makes the photo 9% bigger */
   color: darkblue;
@@ -372,30 +372,30 @@ em:hover {
 }
 
 .whileLoop {
-  background: url("images/elephantsoup.jpg");
+  background: url("../images/elephantsoup.jpg");
 }
 .whileLoop2 {
-  background: url("images/ll22.png");
+  background: url("../images/ll22.png");
 }
 
 .forLoop {
-  background: url("images/nebula (8).jpg");
+  background: url("../images/nebula (8).jpg");
 }
 
 .forLoop2 {
-  background: url("images/nebula (16).jpg");
+  background: url("../images/nebula (16).jpg");
 }
 
 .forLoop3 {
-  background: url("images/nebula (7).jpg");
+  background: url("../images/nebula (7).jpg");
 }
 
 .l-break {
-  background: url("images/nebula (17).jpg");
+  background: url("../images/nebula (17).jpg");
 }
 
 .s-break {
-  background: url("images/nebula (15).jpg");
+  background: url("../images/nebula (15).jpg");
 }
 
 .s-break, .l-break {
@@ -411,7 +411,7 @@ em:hover {
 
 /* js_strings page */
 .javaScriptStrings {
-  background-image: url("images/nebula (9).jpg");
+  background-image: url("../images/nebula (9).jpg");
   font-weight: bold;
   font-family: 'Times New Roman', Times, serif;
   accent-color: blue;
@@ -445,7 +445,7 @@ em:hover {
 }
 
 .str-length {
-  background-image: url("images/elephantsoup.jpg");
+  background-image: url("../images/elephantsoup.jpg");
   border: 4px dotted darkblue;
   padding: 12px;
   color: #ffffff;
@@ -545,7 +545,7 @@ ul {
 
 /* js_str_search_page */
 .js_str_search_page {
-  background-image: url("images/elephantsoup.jpg");
+  background-image: url("../images/elephantsoup.jpg");
   font-family: roboto;
   
 }
@@ -590,8 +590,10 @@ ul {
 }
 
 .js-numbers-page {
-  background-image: url("images/nebula (4).jpg");
+  background-image: url("../images/nebula (4).jpg");
   font-family: 'Times New Roman', Times, serif;
+  width: 100%;
+  margin: 0;
 }
 
 
@@ -601,5 +603,30 @@ ul {
   border-color: antiquewhite;
   color:antiquewhite;
   padding: 8px;
+  overflow-wrap: break-word; /* standard property to break long words */
+  word-wrap: break-word; 
 
+}
+
+.num2 {
+  background-color: rgb(0 0 0 / 0.8);
+  border-color: rgb(241, 163, 163);
+  color:rgb(241, 163, 163);
+  padding: 8px;
+
+}
+
+.num3 {
+  background-image: url("../images/nebula (16).jpg");
+  border-color:  currentColor;
+  color:rgb(241, 163, 163);
+  padding: 8px;
+
+}
+
+.num4 {
+  background-image: url("../images/nebula (7).jpg");
+  border-color:  currentColor;
+  color:rgb(241, 163, 163);
+  padding: 8px;
 }

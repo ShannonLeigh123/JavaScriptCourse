@@ -160,14 +160,3 @@ function endsWithFunction() {
 function resetEndsWithFunction() {
     ss10.textContent = originalSS10;
 }
-
-const ss11 = document.getElementById("ss11");
-const origianlSS11 = ss11.textContent;
-function listStringReference() {
-    let text111 = "at()	Returns an indexed character from a string"; 
-    document.getElementById("ss11").innerHTML = text111;
-}
-
-function resetListStringReference() {
-    ss11.textContent = origianlSS11;
-}
