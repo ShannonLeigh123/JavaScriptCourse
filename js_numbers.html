@@ -441,24 +441,248 @@
 </div>
 
 <div class="container-fluid pt-3 pb-3 my-3  number-bitwise-bigint">
-  <div class="row g-3">
+  <div class="row g-3"><h1 class="display-3 text-white">JavaScript Bitwise Operators</h1>
 
-    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 num4">
-        <h1>JavaScript Bitwise Operators</h1>
-        <p>Bitwise operators treat their operands as a set of 32 bits (zeros and ones), rather than as decimal, hexadecimal, or octal numbers.</p>
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 num4">        
+        <h1>The & (AND) Operator</h1>
+        <p>Bitwise AND returns 1 only if both bits are 1</p>
           <button type="button" onclick="bitwiseOperatorsFunction()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
         <p id="num33" class="num1">let x33 = 5 & 1;
                                    document.getElementById("num33").innerHTML = x33;</p>
           <button type="button" onclick="resetBitwiseOperatorsFunction()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
         <p class="text-info"><i><b></b></i></p>
     </div>
-
-
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 num4">
+      <h1>The | (OR) Operator</h1>
+      <p>Bitwise OR returns 1 if one of the bits is 1</p>
+        <button type="button" onclick="bitwiseOperators2Function()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+      <p id="num34" class="num1">let x34 = 5 | 1;
+                                 document.getElementById("num34").innerHTML = x34;</p>
+        <button type="button" onclick="resetBitwiseOperators2Function()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+      <p class="text-info"><i><b></b></i></p>
+    </div>
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 num4">
+      <h1>The ^ (XOR) Operator</h1>
+      <p>Bitwise XOR returns 1 if the bits are different</p>
+        <button type="button" onclick="bitwiseOperators3Function()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+      <p id="num35" class="num1">let x35 = 5 ^ 1;
+                                 document.getElementById("num35").innerHTML = x35;</p>
+        <button type="button" onclick="resetBitwiseOperators3Function()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+      <p class="text-info"><i><b></b></i></p>
+    </div>
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 num4">
+      <h1>The ~ (NOT) Operator</h1>
+      <p>Bitwise NOT inverts the bits</p>
+        <button type="button" onclick="bitwiseOperators4Function()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+      <p id="num36" class="num1">let x36 = ~5;
+                                 document.getElementById("num36").innerHTML = x36;</p>
+        <button type="button" onclick="resetBitwiseOperators4Function()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+      <p class="text-info"><i><b></b></i></p>
+    </div>
   </div>
 </div>
 
+<div class="container-fluid pt-3 pb-3 my-3  number-bitwise-bigint">
+  <div class="row g-3"><h1 class="display-3 text-white">JavaScript Bitwise Operators</h1>
 
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 num4">
+      <h1>The << (Left Shift) Operator</h1>
+      <p>This is a zero fill left shift. One or more zero bits are pushed in from the right, and the leftmost bits fall off</p>
+        <button type="button" onclick="bitwiseOperators5Function()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+      <p id="num37" class="num1">let x37 = 5 << 1;
+                                 document.getElementById("num37").innerHTML = x37;</p>
+        <button type="button" onclick="resetBitwiseOperators5Function()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+      <p class="text-info"><i><b></b></i></p>
+    </div>
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 num4">
+      <h1>The >> (Right Shift) Operator</h1>
+      <p>This is a sign-propagating right shift. The leftmost bits are filled with the leftmost bit of the original number</p>
+        <button type="button" onclick="bitwiseOperators6Function()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+      <p id="num38" class="num1">let x38 = -5 >> 1;
+                                 document.getElementById("num38").innerHTML = "-5 signed shift right 1 is " + x38;</p>
+        <button type="button" onclick="resetBitwiseOperators6Function()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+      <p class="text-info"><i><b></b></i></p>
+    </div>
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 num4">
+      <h1>JavaScript (Zero Fill) Right Shift (>>>)</h1>
+      <p>This is a zero fill right shift. One or more zero bits are pushed in from the left, and the rightmost bits fall off</p>
+        <button type="button" onclick="bitwiseOperators7Function()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+      <p id="num39" class="num1">let x39 = 5 >>> 1;
+                                 document.getElementById("num39").innerHTML = "5 zero fill shift right 1 is " + x39;</p>
+        <button type="button" onclick="resetBitwiseOperators7Function()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+      <p class="text-info"><i><b></b></i></p>
+    </div>
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 num4">
+      <h1>Left Shift Assignment, The <<= Operator</h1>
+      <p>The Left Shift Assignment Operator left shifts a variable.</p>
+        <button type="button" onclick="bitwiseOperators8Function()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+      <p id="num40" class="num1">let x40 = -100;
+                                 x40 <<= 5;
+                                 document.getElementById("num40").innerHTML = "-100 left shift assignment 5 is " + x40;</p>
+        <button type="button" onclick="resetBitwiseOperators8Function()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+    </div>
+  </div>  
+</div>
 
+<div class="container-fluid text-ceter text-white border border-5 border-light">
+  <h1 class="display-3">JavaScript Convert Decimal to Binary</h1>
+  <button type="button" onclick="dec2binFunction()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button> 
+  <p id="num41" class="num1">document.getElementById("num41").innerHTML = dec2bin(-5);
+                             function dec2bin(dec){
+                             return (dec >>> 0).toString(2);}</p>
+  <button type="button" onclick="resetDec2binFunction()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+</div>
+
+<div class="container-fluid pt-3 pb-3 my-3  number-bitwise-bigint">
+  <div class="row g-3"><h1 class="display-3 text-white">JavaScript Bitwise Operators</h1>
+
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 num4">
+      <h1>Bitwise AND Assignment,The &= Operator</h1>
+      <p>The Bitwise AND Assignment Operator does a bitwise AND operation on two operands and assigns the result to the variable.</p>
+      <button type="button" onclick="bitwiseOperators9Function()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+      <p id="num42" class="num1">let x42 = 5 & 1;
+                                 document.getElementById("num42").innerHTML = x42;</p>
+      <button type="button" onclick="resetBitwiseOperators9Function()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+
+    </div>
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 num4">
+      <h1>Bitwise OR Assignment,The |= Operator</h1>
+      <p>The Bitwise OR Assignment Operator does a bitwise OR operation on two operands and assigns the result to the variable.</p>
+      <button type="button" onclick="bitwiseOperators10Function()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+      <p id="num43" class="num1">let x43 = 5 | 1;
+                                 document.getElementById("num43").innerHTML = x43;</p>
+      <button type="button" onclick="resetBitwiseOperators10Function()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+
+    </div>
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 num4">
+      <h1>Bitwise XOR Assignment,The ^= Operator</h1>
+      <p>The Bitwise XOR Assignment Operator does a bitwise XOR operation on two operands and assigns the result to the variable.</p>
+      <button type="button" onclick="bitwiseOperators11Function()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+      <p id="num44" class="num1">let x44 = 5 ^ 1;
+                                 document.getElementById("num44").innerHTML = x44;</p>
+      <button type="button" onclick="resetBitwiseOperators11Function()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+
+    </div>
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 num4">
+      <h1>Bitwise Right Shift Assignment,The >>= Operator</h1>
+      <p>The Bitwise Right Shift Assignment Operator does a bitwise right shift operation on two operands and assigns the result to the variable.</p>
+      <button type="button" onclick="bitwiseOperators12Function()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+      <p id="num45" class="num1">let x45 = ~5;
+                                 document.getElementById("num45").innerHTML = x45;</p>
+      <button type="button" onclick="resetBitwiseOperators12Function()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+
+    </div>
+
+  </div>  
+</div> 
+
+<div class="container-fluid pt-3 pb-3 my-3  number-bitwise-bigint">
+  <div class="row g-3"><h1 class="display-3 text-white">JavaScript BigInt (A BigInt cannot have decimals)</h1>
+    
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 num4">
+      <h1>JavaScript BigInt</h1>
+      <p>How to Create a BigInt. You can create a BigInt in two ways:</p>
+        <ul>
+          <li>Using an integer literal with an n suffix</li>
+          <li>Using the BigInt() constructor with a string</li>
+        </ul>
+      <button type="button" onclick="bigIntFunction()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+      <p id="num46" class="num1">let x46 = 9999999999999999n;
+                                 let y46 = BigInt("9999999999999999");
+                                 document.getElementById("num46").innerHTML = x46 + "<br>" + y46;</p>
+      <button type="button" onclick="resetBigIntFunction()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+      <p class="text-info"><i><b>Warning !! Numbers are only accurate up to 15 digits.</b></i></p>
+    </div>
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 num4">
+      <h1>BigInt is a JavaScript Datatype</h1>
+      <p>BigInt is the second numeric data type in JavaScript (after Number).</p>
+      <p>With BigInt the total number of supported date types in JavaScript is 8:</p>
+      <ul><strong><em>
+        <li>Number</li>
+        <li>String</li>
+        <li>Boolean</li>
+        <li>Undefined</li>
+        <li>Null</li>
+        <li>Symbol</li>
+        <li>BigInt</li>
+        <li>Object</li>
+      </ul></strong></em>
+
+    </div>
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 num4">
+      <h1>Arithmetic Operators</h1>
+      <p>BigInt supports standard JavaScript arithmetic operators. (+, -, ++, --, *, /, %, **)</p>
+      <p>BigInt Multiply</p>
+      <button type="button" onclick="bigIntMultiplyFunction()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+      <p id="num47" class="num1">let x47 = 9999999999999999n;
+                                 let y47 = 2n;
+                                 document.getElementById("num47").innerHTML = x47 * y47;</p>
+      <button type="button" onclick="resetBigIntMultiplyFunction()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+    </div>
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 num4">
+      <h1>Mixing BigInt and Numbers</h1>
+      <p>BigInt and Number values cannot be mixed in arithmetic operations.</p>
+      <p>Explicit conversion must be done first</p>
+      <button type="button" onclick="bigIntMixFunction()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+      <p id="num48" class="num1">let x = 10n;
+                                 let y = 5;
+                                 let z = Number(x) + y;
+                                 document.getElementById("num48").innerHTML = "Sum of x and y is " + z;</p>
+      <button type="button" onclick="resetBigIntMixFunction()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+      <p class="text-info"><i><b>BigInt to Number: Use the Number() constructor.</b></i></p>
+      <p class="text-info"><i><b>Number to BigInt: Use the BigInt() constructor.</b></i></p>
+
+    </div>  
+  </div>  
+</div>
+
+<div class="container-fluid text-center text-white border border-5 border-light">
+  <img src="images/comparisonOperators.png" class="img-fluid" alt="BigInt Comparison Operators" title="BigInt Comparison Operators">
+</div>
+
+<div class="container-fluid pt-3 pb-3 my-3  number-bitwise-bigint">
+  <div class="row g-3"><h1 class="display-3 text-white">BigInt Hex, Octal and Binary</h1>
+  
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 num4">
+      <h1>JavaScript BigInt</h1>
+      <p>Normal, Octal, Hexadecimal and Binary</p>
+        <button type="button" onclick="bigIntHexOctBinFunction()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+       <p id="num49">let num = 256n;
+                let oct = 0o400n;
+                let hex = 0x100n;
+                let bin = 0b100000000n;
+                document.getElementById("demo").innerHTML = num + "<br>" + oct + "<br>" + hex + "<br>" + bin; </p>
+         <button type="button" onclick="resetBigintHexOctBinFunction()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+    </div>  
+    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 num4">
+      <h1>JavScript Numbers</h1>
+      <p>Integer Precision</p>
+        <button type="button" onclick="bigIntIntegerPrecisionFunction()" class="btn btn-lg btn-light border-5 border-primary my-3">Press Button</button>
+       <p id="num50">let x = 9007199254740992 === 9007199254740993;
+                     document.getElementById("demo").innerHTML = x;</p>
+         <button type="button" onclick="resetBigintIntegerPrecisionFunction()" class="btn btn-sm btn-info border-5 border-light my-3">Reset</button>
+      <p class="text-info"><i><b>Maximum safe integer in JavaScript is 9007199254740991.</b></i></p>
+      <p class="text-info"><i><b>Is 9007199254740992 equal to 9007199254740993?</b></i></p>
+
+     </div>
+      <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 num4">
+      <h1></h1>
+      <p></p>
+        <button></button>
+       <p id="num51"></p>
+         <button></button>
+     </div>
+     <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 num4">
+      <h1></h1>
+      <p></p>
+        <button></button>
+       <p id="num52"></p>
+         <button></button>
+     </div>    
+  
+  
+  </div>
+</div>
 
 
 

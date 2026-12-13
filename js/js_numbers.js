@@ -394,4 +394,182 @@ function bitwiseOperatorsFunction() {
 }
 function resetBitwiseOperatorsFunction() {
     num33.textContent = orNum33;
+}
+
+const num34 = document.getElementById("num34");
+const orNum34 = num34.textContent;
+function bitwiseOperators2Function() {
+    let x34 = 5 | 1;
+    document.getElementById("num34").innerHTML = x34;
+}
+function resetBitwiseOperators2Function() {
+    num34.textContent = orNum34;
+}
+
+const num35 = document.getElementById("num35");
+const orNum35 = num35.textContent;
+function bitwiseOperators3Function() {
+    let x35 = 5 ^ 1;
+    document.getElementById("num35").innerHTML = x35;
 }   
+
+const num36 = document.getElementById("num36");
+const orNum36 = num36.textContent;
+function bitwiseOperators4Function() {
+    let x36 = ~5;
+    document.getElementById("num36").innerHTML = x36;
+}
+function resetBitwiseOperators4Function() {
+    num36.textContent = orNum36;
+}
+
+const num37 = document.getElementById("num37");
+const orNum37 = num37.textContent;
+function bitwiseOperators5Function() {
+    let x37 = 5 << 1;
+    document.getElementById("num37").innerHTML = x37;
+}
+function resetBitwiseOperators5Function() {
+    num37.textContent = orNum37;
+}
+
+const num38 = document.getElementById("num38");
+const orNum38 = num38.textContent;
+function bitwiseOperators6Function() {
+    let x38 = -5 >> 1;
+    document.getElementById("num38").innerHTML = "-5 signed shift right 1 is " + x38;
+}
+function resetBitwiseOperators6Function() {
+    num38.textContent = orNum38;
+}
+
+const num39 = document.getElementById("num39");
+const orNum39 = num39.textContent;
+function bitwiseOperators7Function() {
+    let x39 = 5 >>> 1;
+    document.getElementById("num39").innerHTML = "5 zero fill shift right 1 is " + x39;
+}
+function resetBitwiseOperators7Function() {
+    num39.textContent = orNum39;
+}
+
+const num40 = document.getElementById("num40");
+const orNum40 = num40.textContent;
+function bitwiseOperators8Function() {
+    let x40 = -100;
+    x40 <<= 5;
+    document.getElementById("num40").innerHTML = "-100 left shift assignment 5 is " + x40;
+}
+function resetBitwiseOperators8Function() {
+    num40.textContent = orNum40;
+}
+
+const num41 = document.getElementById("num41");
+const orNum41 = num41.textContent;
+function dec2binFunction() {
+    document.getElementById("num41").innerHTML = dec2bin(-5);
+}       
+document.getElementById("num41").innerHTML = dec2bin(-5);
+function dec2bin(dec){
+    return (dec >>> 0).toString(2);
+}
+function resetDec2binFunction() {
+    num41.textContent = orNum41;
+}
+
+const num42 = document.getElementById("num42");
+const orNum42 = num42.textContent;
+function bitwiseOperators9Function() {
+    let x42 = 5 & 1;
+    document.getElementById("num42").innerHTML = x42;
+}
+function resetBitwiseOperators9Function() {
+    num42.textContent = orNum42;
+}
+
+const num43 = document.getElementById("num43");
+const orNum43 = num43.textContent;
+function bitwiseOperators10Function() {
+    let x43 = 5 | 1;
+    document.getElementById("num43").innerHTML = x43;
+}
+function resetBitwiseOperators10Function() {
+    num43.textContent = orNum43;
+}
+
+const num44 = document.getElementById("num44");
+const orNum44 = num44.textContent;
+function bitwiseOperators11Function() {
+    let x44 = 5 ^ 1;
+    document.getElementById("num44").innerHTML = x44;
+}
+function resetBitwiseOperators11Function() {
+    num44.textContent = orNum44;
+}
+
+const num45 = document.getElementById("num45");
+const orNum45 = num45.textContent;
+function bitwiseOperators12Function() {
+    let x45 = ~5;
+    document.getElementById("num45").innerHTML = x45;
+}
+function resetBitwiseOperators12Function() {
+    num45.textContent = orNum45;
+}
+
+const num46 = document.getElementById("num46");
+const orNum46 = num46.textContent;
+function bigIntFunction() {
+    let x46 = 9999999999999999n;
+    let y46 = BigInt("9999999999999999");
+    document.getElementById("num46").innerHTML = x46 + "<br>" + y46;
+}
+function resetBigIntFunction() {
+    num46.textContent = orNum46;
+}
+
+const num47 = document.getElementById("num47");
+const orNum47 = num47.textContent;
+function bigIntMultiplyFunction() {
+    let x47 = 9999999999999999n;
+    let y47 = 2n;
+    document.getElementById("num47").innerHTML = x47 * y47;
+}
+function resetBigIntMultiplyFunction() {
+    num47.textContent = orNum47;
+}
+
+const num48 = document.getElementById("num48");
+const orNum48 = num48.textContent;
+function bigIntMixFunction() {
+    let x = 10n;
+    let y = 5;
+    let z = Number(x) + y;
+    document.getElementById("num48").innerHTML = "Sum of x and y is " + z;
+}
+function resetBigIntMixFunction() {
+    num48.textContent = orNum48;
+}
+
+const num49 = document.getElementById("num49");
+const orNum49 = num49.textContent;
+function bigIntHexOctBinFunction() {
+    let num = 256n;
+    let oct = 0o400n;
+    let hex = 0x100n;
+    let bin = 0b100000000n;
+    document.getElementById("num49").innerHTML = num + "<br>" + oct + "<br>" + hex + "<br>" + bin;
+}
+function resetBigintHexOctBinFunction() {
+    num49.textContent = orNum49;
+}
+
+const num50 = document.getElementById("num50");
+const orNum50 = num50.textContent;
+function bigIntIntegerPrecisionFunction() {
+    let x = 9007199254740992 === 9007199254740993;
+    document.getElementById("num50").innerHTML = x;
+}
+function resetBigintIntegerPrecisionFunction() {
+    num50.textContent = orNum50;
+}
