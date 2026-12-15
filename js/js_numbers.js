@@ -468,11 +468,14 @@ const num41 = document.getElementById("num41");
 const orNum41 = num41.textContent;
 function dec2binFunction() {
     document.getElementById("num41").innerHTML = dec2bin(-5);
-}       
+} 
+
 document.getElementById("num41").innerHTML = dec2bin(-5);
+
 function dec2bin(dec){
     return (dec >>> 0).toString(2);
 }
+
 function resetDec2binFunction() {
     num41.textContent = orNum41;
 }
