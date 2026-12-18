@@ -144,49 +144,396 @@
 <div class="container-fluid pt-3 pb-3 my-3  js-functions">
   <div class="row g-3">
 
-    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 fun1">
-      <h1></h1>
-      <p></p>
-        <button type="button" onclick="()" class="btn btn-lg border-5 my-3">Press</button>
-      <p id="fun5"></p>
-        <button type="button" onclick="reset()" class="btn btn-sm border-5 my-3">Reset</button>
-      <p class="fun-btn5"><b><i></i></b></p>
+    <div class="col-12 col-md-6 col-lg-6 pt-3 pb-3 border border-3 fun1">
+      <h1>Functions Without return</h1>
+      <p>If a function does not return a value, the return value will be undefined.</p>
+        <button type="button" onclick="displayNoReturnFunction()" class="btn btn-lg  border-5 border-light text-white my-3 fun-btn5">Press</button>
+      <p id="fun9" class="funs">function multi(a,b) {
+                     let x = a * b;}
+                     let result = multi(4,3);
+                     document.getElementById("fun9").innerHTML = "The product is " + result;
+      </p>
+        <button type="button" onclick="resetDisplyNoReturnFunction()" class="btn btn-sm btn-light fw-bold text-primary border-5 border-primary my-3">Reset</button>
+      <p class="fun-inform"><b><i>The value of <strong>result</strong> is undefined</i></b></p>
     </div>
 
-    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 fun1">
-      <h1></h1>
-      <p></p>
-        <button type="button" onclick="()" class="btn btn-lg border-5 my-3">Press</button>
-      <p id="fun6"></p>
-        <button type="button" onclick="reset()" class="btn btn-sm border-5 my-3">Reset</button>
-      <p class="fun-btn5"><b><i></i></b></p>
+    <div class="col-12 col-md-6 col-lg-6 pt-3 pb-3 border border-3 fun1">
+      <h1>Returning Values Early</h1>
+      <p>You can use return to stop a function early, based on a condition</p>
+        <button type="button" onclick="displayReturnEarlyFunction()" class="btn btn-lg  border-5 border-light text-white my-3 fun-btn5">Press</button>
+      <p id="fun10" class="funs">function checkAge(age) {
+                    if (age < 18) {
+                      return "Too young";
+                    }
+                    return "Access granted";
+                  }
+                  answer = checkAge(16);
+                  document.getElementById("demo").innerHTML = answer;</p>
+        <button type="button" onclick="resetDisplayReturnEarlyFunction()" class="btn btn-sm btn-light fw-bold text-primary border-5 border-primary my-3">Reset</button>
+      
     </div>
 
-    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 fun1">
-      <h1></h1>
-      <p></p>
-        <button type="button" onclick="()" class="btn btn-lg border-5 my-3">Press</button>
-      <p id="fun7"></p>
-        <button type="button" onclick="reset()" class="btn btn-sm border-5 my-3">Reset</button>
-      <p class="fun-btn5"><b><i></i></b></p>
+    <div class="col-12 col-md-6 col-lg-6 pt-3 pb-3 border border-3 fun1">
+      <h1>Returning Values to HTML</h1>
+      <p>Returned function values are often used to update HTML content.</p>
+        <button type="button" onclick="dispplayUpdatingHTML()" class="btn btn-lg  border-5 border-light text-white my-3 fun-btn5">Press</button>
+      <p id="fun11" class="funs">function toFahrenheit(celsius) {
+                                 return (celsius * 9/5) + 32;}</p>
+        <button type="button" onclick="resetDisplayUpdatingHTML()" class="btn btn-sm btn-light fw-bold text-primary border-5 border-primary my-3">Reset</button>
+      <p class="fun-inform"><b><i>function toCelsius(farenheit) {return (5 / 9) * (farenheit - 32);}</i></b></p>
+      <p class="fun-inform"><b><i>Opposite 👆🏼</i></b></p>
     </div>
 
-    <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-3 fun1">
-      <h1></h1>
-      <p></p>
-        <button type="button" onclick="()" class="btn btn-lg border-5 my-3">Press</button>
-      <p id="fun8"></p>
-        <button type="button" onclick="reset()" class="btn btn-sm border-5 my-3">Reset</button>
-      <p class="fun-btn5"><b><i></i></b></p>
-    </div>
-
-
-    
+    <div class="col-12 col-md-6 col-lg-6 pt-3 pb-3 border border-3 fun1">
+      <h1>Common Mistakes</h1>
+      <dl>
+        <dt>Forgetting Return</dt>
+        <dd>* A function without return sends back undefined</dd>
+        <dt>Expecting Code after Return to Run</dt>
+        <dd>* Code after return is ignored</dd>
+        <dt>Confusing console.log() with Return</dt>
+        <dd>* console.log() shows output but does not return a value.</dd>
+        <dt>Expecting Return</dt>
+        <dd>* If your function does not return a avlaue, storing it in a a variable will give undefined.</dd>
+      </dl>
+        <button type="button" onclick="message()" class="btn btn-lg  border-5 border-light text-white my-3 fun-btn5">Press</button>
+      <p id="fun12" class="funs">I feel like I'm living the same day over and over and over.........</p>
+        <button type="button" onclick="resetMessage()" class="btn btn-sm btn-light fw-bold text-primary border-5 border-primary my-3">Reset</button>
+     
+    </div>    
   </div>
-</div>    
+</div>
+
+<div class="container-fluid pt-3 pb-3 my-3 js arguments">
+  <div class="row g-3">
+    <div class="col-12 col-md-6 col-lg-4 pt-3 pb-3 border border-3 fun1">
+      <h1>JavaScript Function Arguments</h1>
+      <p>In JavaScript, function parameters and arguments are distinct concepts:</p>
+        <button type="button" onclick="displayArgFunction1()" class="btn btn-lg  border-5 border-light text-white my-3 fun-btn5">Press</button>
+      <p id="fun14" class="funs">function exponent(n,expo) {
+                                   return n ** expo; }
+                                 let result = exponent(5,5);
+                                 document.getElementById("fun14").innerHTML = result;
+      </p>
+        <button type="button" onclick="resetDisplayArgFunction1()" class="btn btn-sm btn-light fw-bold text-light border-5 border-primary my-3 fun-btn5">Reset</button>
+      <p class="fun-inform"><b><i>Parameters (n,expo) are the names listed in the function definition</i></b></p>
+      <p class="fun-inform"><b><i>Arguments (5,5) are the real values passed to, and received by the function.</i></b></p>
+
+    </div>
+
+    <div class="col-12 col-md-6 col-lg-4 pt-3 pb-3 border border-3 fun1">
+      <h1>The Arguments Object</h1>
+      <p>JavaScript Functions have a built-in object called the arguments object.</p>
+      <p>If a function is called with too many arguments (more than declared), these arguments can be reached using the arguments object.</p>
+        <button type="button" onclick="displayArgFunction2()" class="btn btn-lg  border-5 border-light text-white my-3 fun-btn5">Press</button>
+      <p id="fun15" class="funs">let x = findMax(4, 5, 6);
+                                 function findMax() {
+                                    let max = -Infinity;
+                                    for (let i = 0; i < arguments.length; i++) {
+                                      if (arguments[i] > max) {
+                                        max = arguments[i];
+                                      }
+                                    }
+                                    return max;
+                                  }</p>
+        <button type="button" onclick="resetDisplayArgFunction2()" class="btn btn-sm btn-light fw-bold text-white border-5 border-primary my-3 fun-btn5">Reset</button>
+      <p class="fun-inform"><b><i>The argument object contains an array of the arguments used when the function was called (invoked)</i></b></p>
+      <p class="fun-inform"><b><i>This way you can simply use a function to find (for instance) the highest value in a list of numbers:</i></b></p>
+
+    </div>
+
+    <div class="col-12 col-md-6 col-lg-4 pt-3 pb-3 border border-3 fun1">
+      <h1>The Order of Arguments Matters</h1>
+      <p>Arguments are assigned to parameters in the order they appear.</p>
+        <button type="button" onclick="displayArgFunction3()" class="btn btn-lg  border-5 border-light text-white my-3 fun-btn5">Press</button>
+      <p id="fun16" class="funs">function subtract(a,b) {
+                                   return a - b; }
+                                 let x1 = subtract(10,5);
+                                 let x2 = subtract(5,10);
+                                 document.getElementById("fun16").innerHTML = "The results are " + x1 + "and" + x2;
+      </p>
+        <button type="button" onclick="resetDisplayArgFunction3()" class="btn btn-sm btn-light fw-bold text-white border-5 border-primary my-3 fun-btn5">Reset</button>
+      <p class="fun-inform"><b><i>The two calls above return different results because the order is different.</i></b></p>
+
+    </div>
+  </div>
+</div>
+
+<div class="container-fluid pt-3 pb-3 my-3 js arguments">
+  <div class="row g-3">
+
+    <div class="col-12 col-md-6 col-lg-2 pt-3 pb-3 border border-3 fun1">
+      <h1>Arguments Can Be Variables</h1>
+      <p>Arguments do not have to be values. They can also be variables</p>
+        <button type="button" onclick="displayArgFunction4()" class="btn btn-lg  border-5 border-light text-white my-3 fun-btn5">Press</button>
+      <p id="fun17" class="funs">function expressionFunction(s,l,c) {
+                                   return (s**l) / c;
+                                 let j = 6;
+                                 let e = 2;
+                                 let p = 4;
+                                 document.getElementById("fun17").innerHTML = expressionFunction(j,e,p);
+      </p>
+        <button type="button" onclick="resetDisplayArgFunction4()" class="btn btn-sm btn-light fw-bold text-white border-5 border-primary my-3 fun-btn5">Reset</button>
+      <p class="fun-inform"><b><i>JavaScript function definitions do not specify data types for arguments.</i></b></p>
+      <p class="fun-inform"><b><i>JavaScript functions do not perform type checking on the passed arguments.</i></b></p>
+    </div>
+
+    <div class="col-12 col-md-6 col-lg-2 pt-3 pb-3 border border-3 fun1">
+      <h1>JavaScript Arguments</h1>
+      <p><b>num</b> is the parameter and <i>169</i> is the argument.</p>
+        <button type="button" onclick="displayArgFunction5()" class="btn btn-lg  border-5 border-light text-white my-3 fun-btn5">Press</button>
+      <p id="fun18" class="funs">function squareRootFunction(num) {
+                                  return num ** 0.5;
+                                }document.getElementById("fun18").innerHTML = "The square root of 169 is " + squareRootFunction(169);</p>
+        <button type="button" onclick="resetDisplayArgFunction5()" class="btn btn-sm btn-light fw-bold text-white border-5 border-primary my-3 fun-btn5">Reset</button>
+      <p class="fun-inform"><b><i>JavaScript functions do not check the number of arguments received.</i></b></p>
+      <p class="fun-inform"><b><i>Incorrect arguments can return incorrect answers</i></b></p>
+    </div>
+
+    <div class="col-12 col-md-6 col-lg-2 pt-3 pb-3 border border-3 fun1">
+      <h1>Missing Arguments</h1>
+      <p>If a function is called with fewer arguments than parameters, the missing values become undefined.</p>
+        <button type="button" onclick="displayArgFunction6()" class="btn btn-lg  border-5 border-light text-white my-3 fun-btn5">Press</button>
+      <p id="fun19" class="funs">function multiplyAgain(f,u) {
+                                    return f * u; }
+                                 document.getElementById("fun19").innerHTML = multiplyAgain(4);
+      </p>
+        <button type="button" onclick="resetDisplayArgFunction6()" class="btn btn-sm btn-light fw-bold text-white border-5 border-primary my-3 fun-btn5">Reset</button>
+      <p class="fun-inform"><b><i>The missing argument u is undefined, so the result is NaN</i></b></p>
+      <p class="fun-inform"><b><i>A JavaScript function does not perform any checking on parameter values (arguments).</i></b></p>
+    </div>
+
+    <div class="col-12 col-md-6 col-lg-2 pt-3 pb-3 border border-3 fun1">
+      <h1>Default Parameters</h1>
+      <p>You can set default values to a function parameter.</p>
+        <button type="button" onclick="displayArgFunction7()" class="btn btn-lg  border-5 border-light text-white my-3 fun-btn5">Press</button>
+      <p id="demo" class="funs">function myFunction(x, y) {
+                                  if (y === undefined) {
+                                    y = 2;
+                                  }  
+                                  return x * y;
+                                }
+                                document.getElementById("demo").innerHTML = myFunction(4);</p>
+        <button type="button" onclick="resetDisplayArgFunction7()" class="btn btn-sm btn-light fw-bold text-white border-5 border-primary my-3 fun-btn5">Reset</button>
+      <p class="fun-inform"><b><i>If a function is called with missing arguments (less than declared), the missing values are set to undefined.</i></b></p>
+      <p class="fun-inform"><b><i>Sometimes this is acceptable, but sometimes it is better to assign a default value to the parameter</i></b></p>
+    </div>
+
+    <div class="col-12 col-md-6 col-lg-2 pt-3 pb-3 border border-3 fun1">
+      <h1>Default Parameter Values</h1>
+      <p>ECMAScript 2015 allows function parameters to have default values.</p>
+        <button type="button" onclick="displayArgFunction8()" class="btn btn-lg  border-5 border-light text-white my-3 fun-btn5">Press</button>
+      <p id="fun21" class="funs">function myFunction(x, y = 10) {
+                                  return x + y;
+                                }
+                                document.getElementById("demo").innerHTML = myFunction(5);</p>
+        <button type="button" onclick="resetDisplayArgFunction8()" class="btn btn-sm btn-light fw-bold text-white border-5 border-primary my-3 fun-btn5">Reset</button>
+      <p class="fun-inform"><b><i>If y is not passed or undefined, then y = 10</i></b></p>
+      <p class="fun-inform"><b><i>JavaScript arguments are passed by value: The function only gets to know the values, not the argument's locations.</i></b></p>
+    </div>
+
+    <div class="col-12 col-md-6 col-lg-2 pt-3 pb-3 border border-3 fun1">
+      <h1>Function Rest Parameter</h1>
+      <p>The rest parameter (...) allows a function to treat an indefinite nummber of arguments as an array:</p>
+        <button type="button" onclick="displayArgFunction9()" class="btn btn-lg  border-5 border-light text-white my-3 fun-btn5">Press</button>
+      <p id="fun22" class="funs">function sumFunc(...args) {
+                                    let sum = 0;
+                                    for (let arg of args) sum += arg;
+                                    return sum;
+                                }
+                                let x = sumFunc(4, 9, 16, 25, 29, 100, 66, 77);
+                                document.getElementById("fun22").innerHTML = x;</p>
+        <button type="button" onclick="resetDisplayArgFunction9()" class="btn btn-sm btn-light fw-bold text-white border-5 border-primary my-3 fun-btn5">Reset</button>
+      <p class="fun-inform"><b><i>➔ If a function changes an argument's value, it does not change the parameter's original value.</i></b></p>
+      <p class="fun-inform"><b><i>➔ Changes to arguments are not visible (reflected) outside the function.</i></b></p>
+      <p class="fun-inform"><b><i>➔ Arguments are Passed by Value</i></b></p>
+    </div>
+  </div>
+</div>
+
+<div class="container-fluid p-5  my-3 argumentInfo">
+  <h1 class="display-4 text-center">Objects are Passed by Reference</h1>
+    <ul>
+      <li>In JavaScript, object references are values.</li>
+      <li>Because of this, objects will behave like they are passed by reference.</li>
+      <li>If a function changes an object property, it changes the original value.</li>
+      <li><strong>Changes to object properties are visible (reflected) outside the function.</strong></li>
+    </ul>
+<hr>
+  <h1 class="display-4 text-center">Common Mistakes</h1>
+  <table class="table table-striped">
+    <thead>
+      <tr>
+        <th>Confusing Parameters and Arguments</th>
+        <th>Forgetting the Order</th>
+        <th>Missing Arguments</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Parameters are names.</td>
+        <td>Arguments are assigned by position.</td>
+        <td>Use default values to avoid undefined.</td>
+      </tr>
+      <tr>
+        <td>Arguments are values.</td>
+        <td>Unpredictable results will occur if mis-ordered.</td>
+        <td>If a function is called with fewer arguments than parameters, the missing values become undefined.</td>
+      </tr>
+    </tbody>    
+  </table>
+</div>
+
+<div class="container-fluid pt-3 pb-3 my-3 js expressions">
+  <div class="row g-3">
+
+    <div class="col-12 col-md-6 col-lg-6 pt-3 pb-3 border border-3 ex1">
+      <h1>Function Expression</h1>
+      <p>A function expression is a function stored in a variable.</p>
+      <p>A <strong>function expression</strong> can be asssigned to aa variaable, passed as an argument to another function, or returned from a function.</p>
+        <button type="button" onclick="displayExpress1()" class="btn btn-lg  border-5 border-light text-white my-3 fun-btn5">Press</button>
+        <p id="exp1" class="funs">const multiply = function (a, b) {return a * b};
+                                  let z = multiply(4,3);
+                                  document.getElementById("exp1").innerHTML = z;</p>
+        <button type="button" onclick="resetDisplayExpress1()" class="btn btn-sm btn-light fw-bold text-white border-5 border-primary my-3 fun-btn5">Reset</button>
+      <p class="fun-inform"><b><i> ➔ After a function expression has been stored in a variable, the variable can be used as a function</i></b></p>
+      <p class="fun-inform"><b><i> ➔ Function expressions are commonly used to create anonymous functions</i></b></p>
+    </div>
+    
+    <div class="col-12 col-md-6 col-lg-6 pt-3 pb-3 border border-3 ex1">
+      <h1>Functions Stored in Variables</h1>
+      <p>A function expression is a JavaScript statement. It usually ends with a semicolon.</p>
+      <p>This usueful when passing functions to other functions (callbacks).</p>
+        <button type="button" onclick="displayExpress2()" class="btn btn-lg  border-5 border-light text-white my-3 fun-btn5">Press</button>
+        <p id="exp2" class="funs">const sayHello = function() {
+                                     return "Hello";
+                                  };
+                                  run(sayHello);</p>
+        <button type="button" onclick="resetDisplayExpress2()" class="btn btn-sm btn-light fw-bold text-white border-5 border-primary my-3 fun-btn5">Reset</button>
+      <p class="fun-inform"><b><i>➔ Functions stored in variables do not need names but, can also be named.</i></b></p>
+      <p class="fun-inform"><b><i>➔ The variable name is used to call the function.</i></b></p>
+    </div>
+    
+    <div class="col-12 col-md-6 col-lg-6 pt-3 pb-3 border border-3 ex1">
+      <h1>Function vs. Function Expressions</h1>
+      
+        <p>JavaScript functions are defined with the function keyword.</p>
+        <p>JavaScript functions can be defined in differnet ways.</p>
+        <p>Function Declarations & Function Expression define functions, their syntax and how they're handled.</p>
+        <p>They both work the same when you call them</p>
+      
+        <button id="exp3" type="button"  class="btn btn-lg  border-5 border-light text-white my-3 fun-btn5">Press</button>
+        <img id="image" src="images/functions.png" class="img-fluid" alt="Responsive image" style="display: none; width: 600;">
+
+      <p class="fun-inform"><b><i>➔The difference is when they become available in your code</i></b></p>
+      
+    </div>
+    
+    <div class="col-12 col-md-6 col-lg-6 pt-3 pb-3 border border-3 ex1">
+      <h1>Hoisting <i class="fa-regular fa-circle-up fa-float" style="color: rgb(8, 43, 188);"></i></h1>
+      <div class="container-sm hoisting-list">
+        <ul >
+          <li>Function declarations can be called before they are defined.</li>
+          <li>Function expressions can NOT be called before they are defined.</li>
+          <li><b>Function Declarations</b> are "hoisted" to the top of their scope.</li>
+        </ul>
+      </div>
+      <p></p>
+        <button type="button" onclick="displayExpress4()" class="btn btn-lg  border-5 border-light text-white my-3 fun-btn5">Press</button>
+        <p id="exp4" class="funs">let sum = add(2, 3); // Will work
+                                  function add(a, b) {return a + b;}</p>
+        <button type="button" onclick="resetDisplayExpress4()" class="btn btn-sm btn-light fw-bold text-white border-5 border-primary my-3 fun-btn5">Reset</button>
+      <p class="fun-inform"><b><i>➔ Function expressions are not hoisted in the same way as function declarations.</i></b></p>
+      <p class="fun-inform"><b><i>➔ They are created when the execution reaches their definition, and cannot be called before that point:</i></b></p>
+    </div> 
+
+  </div>
+</div>
+
+<div class="container-fluid">
+  <h1 class="text-center text-white display-3">Common Mistakes with Function Expressions</h1>
+    <ul class="mistakes">
+      <li class="text-white">Forgetting the Semicolon (Function Expressions are statements).</li>
+      <li class="text-white">Function Expressions are not hoisted. It cannot be called before definition.</li>
+      <li class="text-white">Confusing Reference, funcName, and calling the function, funcName() .</li>
+      <li class="text-white">Confusing Function Names and Variables. (var name is function reference) </li>
+    </ul>
+</div>
+
+<div class="container-fluid p-3 my-3 border border-5 border-white arrows">
+  <div class="row g-3">
+
+    <div class="col-12 col-md-6 col-lg-3 border border-3 border-primary arrowFun">
+      <h1 class="text-white">Arrow Function Syntax</h1>
+      <p class="text-white">An arrow function uses the => symbol and is always written as a function expression.</p>
+        <button type="button" onclick="displayArrowFun1()" class="btn btn-lg  border-5 border-light text-white my-3 fun-btn5">Press</button>
+        <p id="arr1" class="funs text-white">const add = (a,b) => { return a + b; };</p>
+        <button type="button" onclick="resetDisplayArrowFun1()" class="btn btn-sm btn-light fw-bold text-white border-5 border-primary my-3 fun-btn5">Reset</button>
+      <p class="fun-inform text-white"><b><i>➔ This arrow function does the same thing as a regular function expression.</i></b></p>
+
+    </div>
+
+    <div class="col-12 col-md-6 col-lg-3 border border-3 border-primary arrowFun">
+      <h1 class="text-white">Shorter Syntax</h1>
+      <p class="text-white">If the function body contains only one statement:</p>
+      <p class="text-white">You can remove the word function, the curly brackets, and the return keyword.</p>
+        <button type="button" onclick="displayArrowFun2()" class="btn btn-lg  border-5 border-light text-white my-3 fun-btn5">Press</button>
+        <p id="arr2" class="funs text-white">const multiply22 = (a,b) => a * b;<br>
+                                             let result22 = multiply22(45 ,78);
+                                             document.getElementById("arr2").innerHTML = "The answer is: " + result22;
+        </p>
+        <button type="button" onclick="resetDisplayArrowFun2()" class="btn btn-sm btn-light fw-bold text-white border-5 border-primary my-3 fun-btn5">Reset</button>
+      <p class="fun-inform text-white"><b><i>➔ Regular(long) function syntax:</i></b></p>
+      <p class="fun-inform text-white"><b><i>➔ const multiply = function(a, b) {return a * b}</i></b></p>
+
+    </div>
+
+    <div class="col-12 col-md-6 col-lg-3 border border-3 border-primary arrowFun">
+      <h1 class="text-white">Arrow Functions with One Parameter</h1>
+      <p class="text-white">If a function has only one parameter, you can remove the parentheses.</p>
+        <button type="button" onclick="displayArrowFun3()" class="btn btn-lg  border-5 border-light text-white my-3 fun-btn5">Press</button>
+        <p id="arr3" class="funs text-white">const square = x => x * x;
+                                             document.getElementById("arr3").innerHTML = "The square of 3 is " + square(3);
+        </p>
+        <button type="button" onclick="resetDisplayArrowFun3()" class="btn btn-sm btn-light fw-bold text-white border-5 border-primary my-3 fun-btn5">Reset</button>
+      <p class="fun-inform text-white"><b><i>➔ With Parentheses: const square = (x) => x * x;</i></b></p>
+      <p class="fun-inform text-white"><b><i>➔ You can only omit the return keyword and the curly brackets if the function is a single statement.</i></b></p>
+
+    </div>
+
+    <div class="col-12 col-md-6 col-lg-3 border border-3 border-primary arrowFun">
+      <h1 class="text-white">Arrow Function Parameters</h1>
+      <p class="text-white">If you have parameters, you pass them inside the parentheses.</p>
+        <button type="button" onclick="displayArrowFun4()" class="btn btn-lg  border-5 border-light text-white my-3 fun-btn5">Press</button>
+        <p id="arr4" class="funs text-white">const hello = (val) => "Hello " + val;
+                                             document.getElementById("arr4").innerHTML = hello(" Universe!");</p>
+        <button type="button" onclick="resetDisplayArrowFun4()" class="btn btn-sm btn-light fw-bold text-white border-5 border-primary my-3 fun-btn5">Reset</button>
+      <p class="fun-inform text-white"><b><i>➔ If you have only one parameter, you can skip the parentheses as well</i></b></p>
+      <p class="fun-inform text-white"><b><i>➔  Arrow Functions with No Parameters require parentheses ( )</i></b></p>
+
+    </div>
+
+  </div>
+</div>
+
+<div class="container-md">
+    <a  href="js_timers.html" target="_blank" class="btn btn-lg btn-info border-5 border-dark my-3">Next Page</a>
+</div>
 
 
 
+
+
+
+<script>
+function myFunction(x, y) {
+  if (y === undefined) {
+    y = 2;
+  }  
+  return x * y;
+}
+
+</script>
 
 
 </body>

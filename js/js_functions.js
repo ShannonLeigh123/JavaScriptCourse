@@ -119,3 +119,299 @@ function displayReturnStatementFunction() {
 function resetDisplayReturnStatementFunction() {
     fun8.textContent = originalFun8;
 }
+
+function multi(a,b) {
+    let x = a * b;
+}
+
+const fun9 = document.getElementById("fun9");
+const originalFun9 = fun9.textContent;
+function displayNoReturnFunction() {
+    let result = multi(4,3);
+    document.getElementById("fun9").innerHTML = "The product is " + result;
+}
+function resetDisplyNoReturnFunction() {
+    fun9.textContent = originalFun9;
+}
+
+function checkAge(age) {
+    if (age < 18) {
+        return "Too Young sucka";
+    }
+    return "Access granted";
+}
+
+const fun10 = document.getElementById("fun10");
+const originalFun10 = fun10.textContent;
+function displayReturnEarlyFunction() {
+    answer = checkAge(16);
+    document.getElementById("fun10").innerHTML = answer;
+}
+function resetDisplayReturnEarlyFunction() {
+    fun10.textContent = originalFun10;
+}
+
+function toFahrenheit(celsius) {
+    return (celsius * 9/5) + 32;
+}
+
+const fun11 = document.getElementById("fun11");
+const originalFun11 = fun11.textContent;
+function dispplayUpdatingHTML() {
+    document.getElementById("fun11").innerHTML = toFahrenheit(87);
+}
+function resetDisplayUpdatingHTML() {
+    fun11.textContent = originalFun11;
+}
+
+const fun12 = document.getElementById("fun12");
+const originalFun12 = fun12.textContent;
+function message() {
+    let words = "That's because you are, That's because you are........."
+    document.getElementById("fun12").innerHTML = words;
+}
+function resetMessage() {
+    fun12.textContent = originalFun12;
+}
+
+function exponent(n, expo) {
+    return n ** expo;
+}
+
+const fun14 = document.getElementById("fun14");
+const originalFun14 = fun14.textContent;
+function displayArgFunction1() {
+    let result = exponent(5,5);
+    document.getElementById("fun14").innerHTML = result;
+
+}
+
+function resetDisplayArgFunction1() {
+    fun14.textContent = originalFun14;
+}
+
+
+
+
+function findMax() {
+  let max = -Infinity;
+  for(let i = 0; i < arguments.length; i++) {
+    if (arguments[i] > max) {
+      max = arguments[i];
+    }
+  }
+  return max;
+} 
+
+const fun15 = document.getElementById("fun15");
+const orginalFun15 = fun15.textContent;
+function displayArgFunction2() {
+document.getElementById("fun15").innerHTML = findMax(4, 5, 6);
+}
+
+function resetDisplayArgFunction2() {
+    fun15.textContent = orginalFun15;
+}
+
+function subtract(a, b) {
+    return a - b;    
+}
+const fun16 = document.getElementById("fun16");
+const originalFun16 = fun16.textContent;
+function displayArgFunction3() {
+    let x1 = subtract(10, 5);
+    let x2 = subtract(5, 10);
+    document.getElementById("fun16").innerHTML = "The results are " + x1 +  " and " + x2;
+}
+function resetDisplayArgFunction3() {
+    fun16.textContent = originalFun16;
+}
+
+function expressionFunction(s,l,c) {
+    return (s**l) / c;
+}
+
+const fun17 = document.getElementById("fun17");
+const originalFun17 = fun17.textContent;
+function displayArgFunction4() {
+    let j = 6;
+    let e = 2;
+    let p = 4;
+    document.getElementById("fun17").innerHTML = expressionFunction(j,e,p);
+}
+function resetDisplayArgFunction4() {
+    fun17.textContent = originalFun17;
+}
+
+function squareRootFunction(num) {
+    return num ** 0.5;
+}
+
+const fun18 = document.getElementById("fun18");
+const originalFun18 = fun18.textContent;
+function displayArgFunction5() {
+    document.getElementById("fun18").innerHTML = "The square root of 169 is " + squareRootFunction(169);
+}
+
+function resetDisplayArgFunction5() {
+    fun18.textContent = originalFun18;
+}
+
+function multiplyAgain(f,u) {
+    return f * u;
+}
+
+const fun19 = document.getElementById("fun19");
+const originalFun19 = fun19.textContent;
+function displayArgFunction6() {
+    document.getElementById("fun19").innerHTML = multiplyAgain(666);
+}
+
+function resetDisplayArgFunction6() {
+    fun19.textContent = originalFun19;
+}
+
+
+const fun20 = document.getElementById("demo");
+const originalFun20 = fun20.textContent;
+function displayArgFunction7() {
+    document.getElementById("demo").innerHTML = myFunction(4);
+}
+
+function resetDisplayArgFunction7() {
+    fun20.textContent = originalFun20;
+} 
+
+function myFunctionTwo(g, h = 10) {
+    return g + h;
+}
+
+const fun21 = document.getElementById("fun21");
+const originalFun21 = fun21.textContent;
+function displayArgFunction8() {
+    document.getElementById("fun21").innerHTML = myFunctionTwo(5);
+}
+
+function resetDisplayArgFunction8() {
+    fun21.textContent = originalFun21;
+}
+
+function sumFunc(...args) {
+    let sum = 0;
+    for (let arg of args) sum += arg;
+    return sum;
+}
+
+const fun22 = document.getElementById("fun22");
+const originalFun22 = fun22.textContent;
+function displayArgFunction9() {
+    let x = sumFunc(4, 9, 16, 25, 29, 100, 66, 77);
+    document.getElementById("fun22").innerHTML = x;
+}
+
+function resetDisplayArgFunction9() {
+    fun22.textContent = originalFun22;
+}
+
+const exp1 = document.getElementById("exp1");
+const originalExp1 = exp1.textContent;
+function displayExpress1() {
+    const multiply = function (a, b) {return a * b};
+    let z = multiply(4,3);
+    document.getElementById("exp1").innerHTML = z;
+}
+
+function resetDisplayExpress1() {
+    exp1.textContent = originalExp1;
+}
+
+
+
+
+
+function run(fn) {
+  return fn();
+}
+
+const exp2 = document.getElementById("exp2");
+const originalExp2 = exp2.textContent;
+
+function displayExpress2() {
+  const sayHello = function() {
+     return "Hello";
+};
+document.getElementById("exp2").innerHTML = run(sayHello) + "  Whoever is taking the time to click this button";
+}
+
+function resetDisplayExpress2() {
+    exp2.textContent = originalExp2;
+}
+
+
+
+const button = document.getElementById("exp3");
+const image = document.getElementById("image");
+button.addEventListener("click", function() {
+    if (image.style.display === "none") {
+        image.style.display = "block";
+        button.textContent = "Hide Image"; // Optional: updates button text
+    }else {
+        image.style.display = "none";
+        button.textContent = "Show Image";
+    }    
+});
+
+const exp4 = document.getElementById("exp4");
+const originalExp4 = exp4.textContent;
+function displayExpress4() {
+    let sum = add(2,3);
+    function add(a,b) {return a + b;};
+    document.getElementById("exp4").innerHTML = sum;
+}
+function resetDisplayExpress4() {
+    exp4.textContent = originalExp4;
+}
+
+const arr1 = document.getElementById("arr1");
+const originalArr1 = arr1.textContent;
+function displayArrowFun1() {
+    const add = (a, b) => { return a + b; };
+    document.getElementById("arr1").innerHTML = add(1001,1991);
+}
+function resetDisplayArrowFun1() {
+    arr1.textContent = originalArr1;
+}
+
+const arr2 = document.getElementById("arr2");
+const originalArr2 = arr2.textContent;
+function displayArrowFun2() {
+    const multiply22 = (a, b) => a * b;
+    let result22 = multiply22(45,78);
+    document.getElementById("arr2").innerHTML = "The answer is: " + result22;
+}
+
+function resetDisplayArrowFun2() {
+        arr2.textContent = originalArr2;
+
+}
+
+const arr3 = document.getElementById("arr3");
+const originalArr3 = arr3.textContent;
+function displayArrowFun3() {
+    const square = x => x * x;
+    document.getElementById("arr3").innerHTML = "The square of 3 is " + square(3);
+}
+
+function resetDisplayArrowFun3() {
+    arr3.textContent = originalArr3;
+}
+
+const arr4 = document.getElementById("arr4");
+const originalArr4 = arr4.textContent;
+function displayArrowFun4() {
+    const hello = (val) => "Hello" + val;
+    document.getElementById("arr4").innerHTML = hello("  Universe!");
+}
+function resetDisplayArrowFun4() {
+    arr4.textContent = originalArr4;
+}
