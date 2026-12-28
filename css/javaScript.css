@@ -9,6 +9,8 @@ body {
 
 *, *::before, *::after {
   box-sizing: border-box;
+  overflow-wrap: break-word; /* standard property to break long words */
+  word-wrap: break-word; 
 }
 
 h2 {
@@ -825,5 +827,113 @@ h1 {
 .js-timers {
   background-image: url("../images/susan-lu4esm-moon-5509748_1920.jpg");
   
+}
 
+.timer-btn {
+  background-color: darkred;
+  color: #ffffff;
+
+}
+.timer-btn::after {
+  content: " (the button)";
+  font-size: 0.6rem;
+  color:#ffffff;
+
+}
+
+.timer-btn:hover, .reset-btn:hover, .next-btn:hover {
+  background-color:rgb(94, 5, 94);
+  color:antiquewhite;
+}
+
+.reset-btn {
+  background-color: #000066;
+  color: #ffffff;
+}
+
+.reset-btn::after {
+  content: " (click me)";
+  font-size: 0.6rem;
+  color:#ffffff;
+
+}
+
+.timer-btn:hover::after, .reset-btn:hover::after {
+  content: " (Hovering....)";
+  font-size: 0.6rem;
+  color: rgb(255, 255, 255);
+}
+
+.timer1-btn {
+  background-image: url("../images/autumn.jpg");
+}
+
+.js_objects-page {
+  background-image: url("../images/michaelcalumross-peacock.jpg");
+  font-family: "Times New Roman";
+  padding: 8px;
+
+}
+
+.objects-container {
+    border-color: #66005e62;
+    border-radius: 10px;
+    background-color: rgb(0 0 0 / 0.3);
+}
+
+.objects {
+  background-color: rgb(0 0 144 / 0.5);
+  border-radius: 10px;
+}
+
+.obj-btn {
+  background-color: rgb(95, 3, 95);
+  padding: 4px;
+  border-radius: 10px;
+  color: white;
+}
+.obj-btn::after {
+  content: "( the result)";
+  font-size: 0.6rem;
+  color:#ffffff;
+}
+
+.obj2-btn {
+  background-color: rgb(107, 22, 22);
+  padding: 4px;
+  border-radius: 10px;
+  color: white;
+}
+
+.obj2-btn::after {
+  content: "( the code)";
+  font-size: 0.6rem;
+}
+
+.obj2-btn:hover, .obj-btn:hover {
+  background-color: rgb(155, 87, 219);
+}
+
+.obj-info {
+  background-color: rgba(94, 7, 75, 0.6);
+  border: 2px solid lavender;
+  border-radius: 10px;
+  padding: 4px;
+}
+
+.obj {
+  background-color: rgba(20, 203, 209, 0.7);
+  border: 2px solid rgba(20, 203, 209, 0.288);
+  border-radius: 10px;
+  padding: 4px;
+}
+
+.prop-ul {
+  list-style-type: square;
+  background-color: rgb(0 0 144 / 0.7);
+  border-radius: 10px;
+}
+
+.props {
+  background-color: rgb(0 0 144 / 0.5);
 }

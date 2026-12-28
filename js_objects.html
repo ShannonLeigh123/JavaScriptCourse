@@ -1,0 +1,257 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="css/javaScript.css">
+  <script src="https://kit.fontawesome.com/9d00643829.js" crossorigin="anonymous"></script>
+  <script src="js/js_objects.js" defer></script>
+  <title>JavaScript | Objects </title>
+</head>
+<body class="js_objects-page">
+
+
+<div class="container-fluid  pt-3 pb-3 my-3 object-heading">
+    <h1 class="display-3 text-center text-white fw-bold">JavaScript Objects</h1>
+    <h1 class="display-4 text-center text-white fw-bold">In JavaScript, Objects are King</h1>
+</div>
+
+<div class="container-fluid pt-3 pb-3 my-3 border border-5  objects-container">
+    <div class="row g-3 my-3">
+        <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-2 border-white text-center text-white objects">
+            <h1>JavaScript Objects</h1>
+            <h3>Creating an Object</h3>
+            <button type="button" onclick="showObjFun1()" class="btn btn-lg border-5 border-white text-center my-3 obj-btn">Display </button>
+            <p id="obj1" class="obj">const car = {
+                                        type: "Fiat",
+                                        model: "500",
+                                        color: "Gunsmoke"
+                                    };
+                                    document.getElementById("obj1").innerHTML = "These are the car's deets: + car.type + 
+                                                car.model +  
+                                                car.color;</p>
+            <button type="button" onclick="showOrgText1()" class="btn border-4 border-white text-center my-3 obj2-btn">Show </button>
+            <p class="obj-info"><b><i>type, model, and color are properties</i></b></p>
+            <p class="obj-info"><b><i>"Fiat", "500", and "Gunsmoke" are property values</i></b></p>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-2 border-white text-center text-white objects">
+            <h1>JavaScript Objects</h1>
+            <h3>An <em>Object Literal</em> is the simplest and most common way to define a JavaScript object</h3>
+            <h3>Spaces and line breaks are not important. An object literal can span multiple lines.</h3>            
+            <p id="obj2" class="display-5 text-danger"></p>
+            <p class="obj-info"><b><i>An object literal "literally" describes an object using a concise syntax with zero </i></b></p>
+            <p class="obj-info"><b><i>or more key:value pairs inside curly braces to describe all the object properties.</i></b></p>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-2 border-white text-center text-white objects">
+            <h1>JavaScript Objects</h1>
+            <h3>Empty Object (Using Dot Notation)</h3>
+            <button type="button" onclick="displayEmptyObj()" class="btn btn-lg my-3 p-2 border-5 border-white obj-btn">Display </button>
+            <p id="obj3" class="obj">const myCat = {};
+                                        myCat.fName = "Ronald";
+                                        myCat.lName = "Weasley";
+                                        myCat.age = 8;
+                                        myCat.eyeColor = "Golden Amber";</p>
+            <button type="button" onclick="displayEmptyObjReset()" class="btn my-3 p-2 border-4 border-white obj2-btn">Show </button>
+            <p class="obj-info"><b><i>You should declare objects with the const keyword.</i></b></p>
+            <p class="obj-info"><b><i>There is no need to use new Object().<br>For readability, simplicity and speed, use an object literal instead</i></b></p>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-2 border-white text-center text-white objects">
+            <h1>JavaScript Objects</h1>
+            <h3>Object Properties (Acessesed 2 Ways)</h3>
+            <p class="obj-info"><b><i>⬅️ Dot Notation </i></b></p>
+            <p class="obj-info"><b><i>Bracket Notation ⬇️</i></b></p>
+            <button type="button" onclick="displayObjProp()" class="btn btn-lg my-3 p-2 border-5 border-white obj-btn">Display </button>
+            <p id="obj4" class="obj">const humanoid = {
+                                        firstName: "Ewoope",
+                                        lastName: "Flubinworser",
+                                        solarSytem: "DumbAssopian Galaxy",
+                                    };
+                                    document.getElementById("obj4").innerHTML = humanoid["firstName"] + " is from the " + humanoid["solarSytem"];</p>
+            <button type="button" onclick="displayObjPropReset()" class="btn my-3 p-2 border-4 border-white obj2-btn">Show </button>
+            <p class="obj-info"><b><i>Objects are containers for Properties and Methods.</i></b></p>
+            <p class="obj-info"><b><i>Properties are named Values stored as key:value pairs.</i></b></p>
+            <p class="obj-info"><b><i>Methods are Functions stored as key:function() pairs.</i></b></p>
+        </div>
+    </div>
+
+    <div class="row g-3 my-3">
+
+        <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-2 border-white text-center text-white objects">
+            <h1>JavaScript Object Methods</h1>
+            <h3>A method is a function definition stored as a property value.</h3>
+            <p class="obj-info"><b><i>Objects can also have methods.<br>
+                     Object methods are actions that can be performed on objects.<br>
+                     Object methods are function definitions stored as property values:</i></b></p>
+            <button type="button" onclick="displayObjMethod1()" class="btn btn-lg my-3 p-2 border-5 border-white obj-btn">Display </button>
+            <p id="obj5" class="obj">const person = {
+                                    first: "John",
+                                    last: "FuckFace",
+                                    age: 109,
+                                    fullName: function() {
+                                        return this.first + " " + this.last;
+                                    }
+                                };
+                                document.getElementById("obj5").innerHTML = person.fullName();</p>
+            <button type="button" onclick="displayObjMethod1Reset()" class="btn my-3 p-2 border-4 border-white obj2-btn">Show </button>
+            <p class="obj-info"><b><i>In an object method, this refers to the object.</i></b></p>
+            <p class="obj-info"><b><i>In the example above, this refers to the person object.</i></b></p>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-2 border-white text-center text-white objects">
+            <h1>JavaScript Object Properties</h1>
+            <h3>A JavaScript object is a collection of properties.</h3>
+            <h3>Properties can be changed, added, and deleted</h3>
+            <p>You can access properties in these ways:</p>
+              <ul class="prop-ul">
+                <li>Dot Notation | let age = person.age;</li>
+                <li>Bracket Notation | let age = person[age];</li>
+                <li>Expression | let age = person[x];</li>
+              </ul>
+            <button type="button" onclick="displayBracketNotation()" class="btn btn-lg my-3 p-2 border-5 border-white obj-btn">Display </button>
+            <p id="obj6" class="obj">const blah = {
+                                    blah1: "Fuck",
+                                    blah2: "Face",
+                                    blah3: "McFuck"
+
+                                };
+                                let n1 = "blah1";
+                                let n2 = "blah2";
+                                let n4 = "blah3";
+                                let n3 = blah[n1] + " " + blah[n2] + " " + blah[n4];
+                                document.getElementById("obj6").innerHTML = n3;</p>
+            <button type="button" onclick="displayBracketNotationReset()" class="btn my-3 p-2 border-4 border-white obj2-btn">Show </button>
+           <p class="obj-info"><b><i>Bracket notation is useful when the property name is stored in a variable:</i></b></p>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-2 border-white text-center text-white objects">
+            <h1>JavaScript Objects</h1>
+            <h3>Changing Properties</h3>
+            <h3>Property Access Using Brackets [ ]</h3>
+            <button type="button" onclick="displayPropertyChange()" class="btn btn-lg my-3 p-2 border-5 border-white obj-btn">Display </button>
+            <p id="obj7" class="obj">    const pet = {
+                                            petName: "Mr.",
+                                            petLastName: "Miyagi",
+                                            petAge: 14
+                                            };
+                                            pet.petAge = 15;
+                                            document.getElementById("obj7").innerHTML = pet.petName + " is " + pet.petAge;
+                                            </p>
+            <button type="button" onclick="displayPropertyChangeReset()" class="btn my-3 p-2 border-4 border-white obj2-btn">Show </button>            
+            <p class="obj-info"><b><i>You can change the value of a property</i></b></p>
+            <p class="obj-info"><b><i>You can add a new property by simply giving it a value:<br>pet.breed = "Tabby Cat"</i></b></p>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-2 border-white text-center text-white objects">
+            <h1>JavaScript Objects</h1>
+            <h3>Deleting Properties</h3>
+            <button type="button" onclick="displayDelete()" class="btn btn-lg my-3 p-2 border-5 border-white obj-btn">Display </button>
+            <p id="obj18" class="obj">const person = {
+                                        firstName: "John",
+                                        lastName: "Doe",
+                                        age: 50,
+                                        };
+                                        delete person["age"];</p>
+            <button type="button" onclick="displayDeleteReset()" class="btn my-3 p-2 border-4 border-white obj2-btn">Show </button>
+            <p class="obj-info"><b><i>The <code>delete</code> keyword deletes the value and property.</i></b></p>
+            <p class="obj-info"><b><i>After deleting, the property is removed. Accessing it will return <code>undefined</code>.</i></b></p>
+        </div>
+    </div>
+</div>
+
+<div class="container-lg text-center text-white border border-5 border-info pt-3 my-3 props">
+
+    <div class="continer-md p-2 border border-3 border-primary my-2">
+        <h1>Check if a property Exists</h1>
+        <h2>Use the <code>in</code> operator to check if a property exists in an object</h2>
+        <p class="obj-info"><b>Code: let result = ("firstName" in person);
+                                  document.getElementById("checkIn").innerHTML = result;</b></p>
+        <p id="checkIn" class="obj"></p>
+    </div>
+
+    <div class="continer-md p-2 border border-3 border-primary my-2">
+        <h1>Nested Objects</h1>
+        <p>Property values in an object can be other objects</p>
+        <p class="obj-info"><b>const myObj = {
+                                    name: "John",
+                                    age: 30,
+                                    myCars: {
+                                        car1: "Ford",
+                                        car2: "BMW",
+                                        car3: "Fiat"
+                                    }
+                                    }
+                                    document.getElementById("demo").innerHTML = myObj.myCars.car2;</b></p>
+        <p id ="nested" class="obj"></p>
+        <p class="obj-info"><b><i>You can access nested objects using the dot notation or the bracket notation</i></b></p>
+    </div>
+
+</div>
+
+<div class="container-fluid pt-3 pb-3 my-3 border border-5 border-primary object-methods">
+    <div class="row g-3 my-3">
+
+        <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-2 border-white text-center text-white object-method">
+            <h1></h1>
+            <h3></h3>
+            <p></p>
+            <button type="button" onclick="" class="btn btn-lg border-5 border-white my-3 obj-btn">Display </button>
+            <p id="" class="obj"></p>
+            <button type="button" onclick="" class="btn my-3 p-2 border-4 border-white obj2-btn">Show </button>
+            <p class="obj-info"><b><i>Methods are actions that can be performed on objects.<br>Methods are functions stored as property values.</i></b></p>   
+            <p class="obj-info"><b><i></i></b></p>          
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-2 border-white text-center text-white object-method">
+            <h1></h1>
+            <h3></h3>
+            <p></p>
+            <button type="button" onclick="" class="btn btn-lg border-5 border-white my-3 obj-btn">Display </button>
+            <p id="" class="obj"></p>
+            <button type="button" onclick="" class="btn my-3 p-2 border-4 border-white obj2-btn">Show </button>
+            <p class="obj-info"><b><i></i></b></p>   
+            <p class="obj-info"><b><i></i></b></p>           
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-2 border-white text-center text-white object-method">
+            <h1></h1>
+            <h3></h3>
+            <p></p>
+            <button type="button" onclick="" class="btn btn-lg border-5 border-white my-3 obj-btn">Display </button>
+            <p id="" class="obj"></p>
+            <button type="button" onclick="" class="btn my-3 p-2 border-4 border-white obj2-btn">Show </button>
+            <p class="obj-info"><b><i></i></b></p>   
+            <p class="obj-info"><b><i></i></b></p>          
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-2 border-white text-center text-white object-method">
+            <h1></h1>
+            <h3></h3>
+            <p></p>
+            <button type="button" onclick="" class="btn btn-lg border-5 border-white my-3 obj-btn">Display </button>
+            <p id="" class="obj"></p>
+            <button type="button" onclick="" class="btn my-3 p-2 border-4 border-white obj2-btn">Show </button>
+            <p class="obj-info"><b><i></i></b></p>   
+            <p class="obj-info"><b><i></i></b></p>           
+        </div>
+
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
+
