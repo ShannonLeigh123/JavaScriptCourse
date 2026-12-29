@@ -161,9 +161,9 @@
     </div>
 </div>
 
-<div class="container-lg text-center text-white border border-5 border-info pt-3 my-3 props">
+<div class="container-md text-center text-white border border-5 border-info pt-3 my-3 props">
 
-    <div class="continer-md p-2 border border-3 border-primary my-2">
+    <div class="continer-sm p-2 border border-3 border-primary my-2">
         <h1>Check if a property Exists</h1>
         <h2>Use the <code>in</code> operator to check if a property exists in an object</h2>
         <p class="obj-info"><b>Code: let result = ("firstName" in person);
@@ -171,7 +171,7 @@
         <p id="checkIn" class="obj"></p>
     </div>
 
-    <div class="continer-md p-2 border border-3 border-primary my-2">
+    <div class="continer-sm p-2 border border-3 border-primary my-2">
         <h1>Nested Objects</h1>
         <p>Property values in an object can be other objects</p>
         <p class="obj-info"><b>const myObj = {
@@ -194,50 +194,250 @@
     <div class="row g-3 my-3">
 
         <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-2 border-white text-center text-white object-method">
-            <h1></h1>
-            <h3></h3>
-            <p></p>
-            <button type="button" onclick="" class="btn btn-lg border-5 border-white my-3 obj-btn">Display </button>
-            <p id="" class="obj"></p>
-            <button type="button" onclick="" class="btn my-3 p-2 border-4 border-white obj2-btn">Show </button>
-            <p class="obj-info"><b><i>Methods are actions that can be performed on objects.<br>Methods are functions stored as property values.</i></b></p>   
-            <p class="obj-info"><b><i></i></b></p>          
+            <h1>JavaScript Objects</h1>
+            <h3>Object Methods</h3>
+            <p>A method is a function definition stored as a property value.</p>
+            <button type="button" onclick="displayObjectMethod1()" class="btn btn-lg border-5 border-white my-3 obj-btn">Display </button>
+            <p id="obj-meth1" class="obj">const person = {<br>
+                                            firstName: "Tweetie",<br>
+                                            lastName: "Bird",<br>
+                                            age: 50,<br>
+                                            fullName: function() {<br>
+                                                return this.firstName + "*" + this.lastName;  }};<br>
+
+                                            document.getElementById("demo").innerHTML = person.fullName();</p>
+            <button type="button" onclick="resetdisplayObjectMethod1()" class="btn my-3 p-2 border-4 border-white obj2-btn">Show </button>
+            <p class="obj-info"><b><i>Methods are actions that can be performed on objects.<br>Methods are functions stored as property values.</i></b></p>                        
         </div>
 
         <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-2 border-white text-center text-white object-method">
-            <h1></h1>
-            <h3></h3>
-            <p></p>
-            <button type="button" onclick="" class="btn btn-lg border-5 border-white my-3 obj-btn">Display </button>
-            <p id="" class="obj"></p>
-            <button type="button" onclick="" class="btn my-3 p-2 border-4 border-white obj2-btn">Show </button>
-            <p class="obj-info"><b><i></i></b></p>   
-            <p class="obj-info"><b><i></i></b></p>           
+            <h1>The <code>this</code> Keyword</h1>
+            <h3>In an object method, <code>this</code> refers to the object</h3>
+            
+            <button type="button" onclick="displayThisKeyword()" class="btn btn-lg border-5 border-white my-3 obj-btn">Display </button>
+            <p id="thisKey" class="obj">const elephant = {<br>
+                                            eName: "Ellie",<br>
+                                            eLastName: "Phantess",<br>
+                                            color: "Grey",<br>
+                                            age: 225,<br>
+                                            id: 101099,<br>
+                                            getId: function() {<br>
+                                                return this.id;<br>                                         }                                        };
+                                        let number = elephant.getId();<br>
+                                        document.getElementById("thisKey").innerHTML = "The number is " + number;</p>
+            <button type="button" onclick="resetDisplayThisKeyword()" class="btn my-3 p-2 border-4 border-white obj2-btn">Show </button>
+            <p class="obj-info"><b><i>In the example above, this refers to the person object.</i></b></p>   
+            <p class="obj-info"><b><i>this.id means the id property of the person object.</i></b></p>           
         </div>
 
         <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-2 border-white text-center text-white object-method">
-            <h1></h1>
-            <h3></h3>
+            <h1>Adding a Method to an Object</h1>
+            <h3>You can add a method to an object by assigning a function to a property.</h3>
             <p></p>
-            <button type="button" onclick="" class="btn btn-lg border-5 border-white my-3 obj-btn">Display </button>
-            <p id="" class="obj"></p>
-            <button type="button" onclick="" class="btn my-3 p-2 border-4 border-white obj2-btn">Show </button>
-            <p class="obj-info"><b><i></i></b></p>   
-            <p class="obj-info"><b><i></i></b></p>          
+            <button type="button" onclick="displayAddingMethod()" class="btn btn-lg border-5 border-white my-3 obj-btn">Display </button>
+            <p id="addMethod" class="obj">// Add a Method (person.name is a property with a function assigned to it)<br>
+                                            person.name = function() {<br>
+                                            return this.firstName + " " + this.lastName;                                            };</p>
+            <button type="button" onclick="resetAddingMethod()" class="btn my-3 p-2 border-4 border-white obj2-btn">Show </button>
+            <p class="obj-info"><b><i>If you call a method with parentheses it will execute as a function.</i></b></p>   
+            <p class="obj-info"><b><i>Without parentheses you get the function itself.</i></b></p>          
         </div>
 
         <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-2 border-white text-center text-white object-method">
-            <h1></h1>
-            <h3></h3>
-            <p></p>
-            <button type="button" onclick="" class="btn btn-lg border-5 border-white my-3 obj-btn">Display </button>
-            <p id="" class="obj"></p>
-            <button type="button" onclick="" class="btn my-3 p-2 border-4 border-white obj2-btn">Show </button>
-            <p class="obj-info"><b><i></i></b></p>   
-            <p class="obj-info"><b><i></i></b></p>           
+            <h1>Adding a JavaScript Method</h1>
+            <h3>JavaScript <code>toUpperCase()</code> method to convert text to uppercase.</h3>                        
+            <p id="addMethodJSF"class="obj">// Create an Object<br>
+                                            const person = {
+                                            firstName: "John",
+                                            lastName: "Doe",
+                                            id: 5566,
+                                            };<br>
+                                            // Add a Method<br>
+                                            person.name = function() {
+                                            return (this.firstName + " " + this.lastName).toUpperCase();
+                                            };<br>
+                                            // Display Object Data<br>
+                                            document.getElementById("demo").innerHTML =
+                                            "My father is " + person.name(); </p>
+            
+            <p class="obj-info"><b><i>Result = My father is JOHN DOE</i></b></p>                         
         </div>
-
     </div>
+</div>
+
+<div class="container-fluid d-flex pt-3 pt-3 mx-2 border border-5 border-white thisKeyword">
+
+    <div class="container-sm border border-5 border-info text-white thisssss">
+        <h1><code>this</code> in Objects.<code>this</code> in an Object Method</h1>
+        <p>The <code>this</code> keyword refers to an object.</p>
+        <p>In JavaScript, <code>this</code> is used to access the object that is calling a method.</p>
+        <p class="obj-info bg-white"><b><code>const person = {<br>
+                                        firstName: "John",<br>
+                                        lastName: "Doe",<br>
+                                        age: 50,<br>
+                                        fullName: function() {<br>
+                                            return this.firstName + " " + this.lastName; }};</code></b></p>
+        <p class="obj-info text-white"><b><i>* this.firstName refers to the firstName property of the person object<br>
+                                             * this.lastName refers to the lastName property of the person object.</i></b></p>
+    </div>
+
+    <div class="container-sm border border-5 border-info text-white thisssss">
+        <h1>The this keyword</h1>
+        <h3>It makes it possible to use the same method with different objects</h3>
+        <button type="button" onclick="sameMethod()" class="btn btn-lg bg-white border-5 border-primary my-3">ShowResult</button>
+        <p id="thisKeyword" class="obj-info">const person1 = {
+                                    name: "John",
+                                    hello: function() {
+                                        return "Hello " + this.name;
+                                    }
+                                    };
+
+                                    const person2 = {
+                                    name: "Anna",
+                                    hello: function() {
+                                        return "Hello " + this.name;
+                                    }
+                                    };
+
+                                    document.getElementById("thisKeyword").innerHTML = person1.hello() + " , " + person2.hello();</p>
+        <button type="button" onclick="resetSameMethod()" class="btn my-3 p-2 border-4 border-white obj2-btn">Show </button>        
+    </div>
+
+    <div class="container-sm border border-5 border-info text-white thisssss">
+        <h1>The <b>this</b> Keyword</h1>
+        <p>When used alone, <b>this</b> refers to the global object.</p>
+        <p>In this example, the global object is the <b>window object</b>.</p>
+        <button type="button" onclick="displaythisAlone()" class="btn btn-lg bg-white border-5 border-primary my-3">ShowResult</button>
+        <p id="thisAlone" class="obj-info">let x = this;<br>
+                                           document.getElementById("demo").innerHTML = "This is: " + x;</p>
+        <button type="button" onclick="resetThisAlone()" class="btn my-3 p-2 border-4 border-white obj2-btn">Show </button>        
+    </div>
+
+    <div class="container-sm border border-5 border-info text-white thisssss">
+        <h1>The JavaScript <i>this</i> Keyword</h1>
+        <p>In a function, by default, <b>this</b> is the global object.</p>
+        <p>In this example, the global object is the <b>window object</b>.</p>
+        <button type="button" onclick="displaythisInFunc()" class="btn btn-lg bg-white border-5 border-primary my-3">ShowResult</button>
+        <p id="thisInFunc" class="obj-info">document.getElementById("demo").innerHTML = "This is: " + myFunction();<br>
+                                            function myFunction() {<br>
+                                            return this; }</p>
+        <button type="button" onclick="resetdisplaythisInFunc()" class="btn my-3 p-2 border-4 border-white obj2-btn">Show </button>        
+    </div>
+</div>
+
+<div class="container-fluid pt-3 pb-3 my-3 border border-5  displayObjectsContainer">
+    <div class="row g-3 my-3">
+
+        <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-2 border-white text-center text-white objects">
+            <h1>JavaScript Display Objects</h1>
+            <p id="display1" class="obj-info">const person = {<br>
+                                                name: "John",<br>
+                                                age: 30,<br>
+                                                city: "New York" };<br>
+                                                // Display Object<br>
+                                                let text = person.name + "" + person.age + "" + person.city;
+                                                document.getElementById("demo").innerHTML = text;</p>
+            <h3>Results:<br>John<br>30<br>New York</h3>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-2 border-white text-center text-white objects">
+            <h1>Using a For .. In Loop</h1>
+            <h3>Display Properties</h3>
+            <p>The properties of an object can be collected in a loop</p>
+            <button type="button" onclick="displayForLoop()" class="btn btn-lg bg-white border-5 border-primary my-3">ShowResult</button>
+            <p id="loop" class="obj-info">const animal = {<br>
+                                            name: "Percy",<br>
+                                            age: 1,<br>
+                                            city: "Jeanerette"<br>                                        };
+                                        let text = "";<br>
+                                        for (let x in animal) {<br>
+                                            text += animal[x] + " ";<br>                                        };
+                                        document.getElementById("loop").innerHTML = text;</p>
+            <button type="button" onclick="displayForLoopReset()" class="btn my-3 p-2 border-4 border-white obj2-btn">Show </button>
+            <p class="obj-info"><b><i>You must use animal[x] in the loop.<br>animal.x will NOT work(x is the loop variable).</i></b></p>            
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-2 border-white text-center text-white objects">
+            <h1>Using Object.values()</h1>
+            <p><code>Object.values( )</code> creates an array from the property values</p>
+            <button type="button" onclick="displayValues()" class="btn btn-lg bg-white border-5 border-primary my-3">ShowResult</button>
+            <p id="value" class="obj-info">const animal1 = {
+                                                name: "Percy",
+                                                age: 1,
+                                                city: "Jeanerette"
+                                            };
+                                            const myArray = Object.values(animal1);
+                                            let textArr = myArray.toString();
+                                            document.getElementById("value").innerHTML = textArr;</p>
+            <button type="button" onclick="displayValuesReset()" class="btn my-3 p-2 border-4 border-white obj2-btn">Show </button>
+            <p class="obj-info"><b><i>Using JSON.stringify() to convert objects to a string:<br>let text = JSON.stringify(animal1);</i></b></p>
+            <p class="obj-info"><b>The result will be a string written in JSON notation:<br> {"name":"Percy","age":1,"city":"Jeanerette"}</b></p>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3 pt-3 pb-3 border border-2 border-white text-center text-white objects">
+            <h1>Using Object.entries()</h1>
+            <p><code>Object.entries()</code> Method makes it simple to use objects in loops.</p>
+            <button type="button" onclick="displayObjEntries()" class="btn btn-lg bg-white border-5 border-primary my-3">ShowResult</button>
+            <p id="objEntries" class="obj-info">const fruits = {Bananas:300, Oranges:200, Apples:500};
+                                                    let textFruit = "";
+                                                    for (let [fruit, amount] of Object.entries(fruits)) {
+                                                        textFruit += fruit + ": " + amount + "<br>";
+                                                    }
+                                                    document.getElementById("objEntries" ).innerHTML = textFruit;</p>
+            <button type="button" onclick="displayObjEntriesReset()" class="btn my-3 p-2 border-4 border-white obj2-btn">Show </button>
+        </div>
+    </div>
+</div>
+
+<div class="container-lg border border-5 border-white pt-3 pb-3 my-3 text-center js-constructor">
+
+    <div class="container-sm text-light border border-4 border-primary p-3 my-3">
+        <h1>Object Constructors</h1>
+        <p>To create an object type we use an object constructor function.</p>
+        <button type="button" onclick="displayObjConstr()" class="btn btn-lg bg-white border-5 border-primary my-3">ShowResult</button>
+        <p id="constr1" class="obj-info text-white">function Person(first, last, age, eye) {<br>
+                                            this.firstName = first;<br>
+                                            this.lastName = last;<br>
+                                            this.age = age;<br>
+                                            this.eyeColor = eye; }<br>
+                                        const myFather = new Person("Fuck", "You", 92, "Amber");<br>
+                                        const myMother = new Person("Sally", "Rally", 48, "green");<br>
+                                        const mySister = new Person("Anna", "Rally", 18, "green");<br>
+                                        document.getElementById("constr1").innerHTML =<br>
+                                        "My sloth is " + myFather.age + ".";</p>
+        <button type="button" onclick="displayObjConstrReset()" class="btn my-3 p-2 border-4 border-white obj2-btn">Show </button>
+        <p class="obj-info"><b><i>In the constructor function, this has no value.<br>The value of this will become the new object when a new object is created.</i></b></p>
+        <p class="obj-info"><b><i>Now we can use new Person() to create many new Person objects:</i></b></p>
+    </div>
+
+    <div class="container-sm border border-4 border-primary p-3 my-3 text-white">
+        <h1>Property Default Values</h1>
+        <p>A value given to a property will be a default value for all objects created by the constructor:</p>
+        <button type="button" onclick="display()" class="btn btn-lg bg-white border-5 border-primary my-3">ShowResult</button>
+        <p id="" class="obj-info"></p>
+        <button type="button" onclick="displayReset()" class="btn my-3 p-2 border-4 border-white obj2-btn">Show </button>
+        <p class="obj-info"><b><i></i></b></p>
+    </div>
+
+    <div class="container-sm border border-4 border-primary p-3 my-3">
+        <h1></h1>
+        <p></p>
+        <button type="button" onclick="display()" class="btn btn-lg bg-white border-5 border-primary my-3">ShowResult</button>
+        <p id="" class="obj-info"></p>
+        <button type="button" onclick="displayReset()" class="btn my-3 p-2 border-4 border-white obj2-btn">Show </button>
+        <p class="obj-info"><b><i></i></b></p>
+    </div>
+
+    <div class="container-sm border border-4 border-primary p-3 my-3">
+        <h1></h1>
+        <p></p>
+        <button type="button" onclick="display()" class="btn btn-lg bg-white border-5 border-primary my-3">ShowResult</button>
+        <p id="" class="obj-info"></p>
+        <button type="button" onclick="displayReset()" class="btn my-3 p-2 border-4 border-white obj2-btn">Show </button>
+        <p class="obj-info"><b><i></i></b></p>
+    </div>
+
+
 </div>
 
 
@@ -245,10 +445,9 @@
 
 
 
-
-
-
-
+<div class="container-md">
+    <a  href="js_scope.html" target="_blank" class="btn btn-lg btn-dark border-5 border-white my-3 next-btn">Next Page</a>
+</div>
 
 
 

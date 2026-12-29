@@ -147,3 +147,177 @@ const myObj = {
   }
 }
 document.getElementById("nested").innerHTML = myObj.myCars.car2;
+
+const objmeth1 = document.getElementById("obj-meth1");
+const objmeth11 = objmeth1.textContent;
+function displayObjectMethod1() {
+    const peep = {
+        firstPeep: "Tweetie",
+        lastPeep: "Bird",
+        agePeep: 350,
+        fullPeep: function() {
+            return this.firstPeep + "*" + this.lastPeep;
+        }
+    };
+    document.getElementById("obj-meth1").innerHTML = peep.fullPeep();
+}
+function resetdisplayObjectMethod1() {
+    objmeth1.textContent= objmeth11;
+}
+
+const thisKey = document.getElementById("thisKey");
+const thisKeyOrig = thisKey.textContent;
+function displayThisKeyword() {
+    const elephant = {
+        eName: "Ellie",
+        eLastName: "Phantess",
+        color: "Grey",
+        age: 225,
+        id: 101099,
+        getId: function() {
+            return this.id;
+        }
+    };
+    let number = elephant.getId();
+    document.getElementById("thisKey").innerHTML = "The number is " + number;
+}
+function resetDisplayThisKeyword() {
+    thisKey.textContent = thisKeyOrig;
+}
+
+const addMethod = document.getElementById("addMethod");
+const addMethodOrig = addMethod.textContent;
+function displayAddingMethod() {
+    const person = {
+        firstName: "John",
+        lastName: "Doe",
+        id: 5566,
+};
+
+// Add a Method
+person.name = function() {
+  return this.firstName + " " + this.lastName;
+};
+
+
+// Display Object Data
+document.getElementById("addMethod").innerHTML =
+"My father is " + person.name(); 
+}
+function resetAddingMethod() {
+    addMethod.textContent = addMethodOrig;
+}
+
+const thisKeyword = document.getElementById("thisKeyword");
+const thisKeywordOrigin = thisKeyword.textContent;
+function sameMethod() {
+const person1 = {
+  name: "John",
+  hello: function() {
+    return "Hello " + this.name;
+  }
+};
+
+const person2 = {
+  name: "Anna",
+  hello: function() {
+    return "Hello " + this.name;
+  }
+};
+
+document.getElementById("thisKeyword").innerHTML = person1.hello() + " , " + person2.hello();
+}
+function resetSameMethod() {
+    thisKeyword.textContent = thisKeywordOrigin;
+}
+
+const thisAlone = document.getElementById("thisAlone");
+const thisAloneOrigin = thisAlone.textContent;
+function displaythisAlone() {
+    let x = this;
+    document.getElementById("thisAlone").innerHTML = "This is: " + x;
+}
+function resetThisAlone() {
+    thisAlone.textContent = thisAloneOrigin;
+}
+
+const thisInFunc = document.getElementById("thisInFunc");
+const thisInFuncOrigin = thisInFunc.textContent;
+function displaythisInFunc() {
+    document.getElementById("thisInFunc").innerHTML = "This is: " + myFunction();
+    function myFunction() {
+        return this;
+    }
+}
+function resetdisplaythisInFunc() {
+    thisInFunc.textContent = thisInFuncOrigin;
+}
+
+const loop = document.getElementById("loop");
+const loopOrigin = loop.textContent;
+function displayForLoop() {
+    const animal = {
+        name: "Percy",
+        age: 1,
+        city: "Jeanerette"
+    };
+    let text = "";
+    for (let x in animal) {
+        text += animal[x] + " ";
+    };
+    document.getElementById("loop").innerHTML = text;
+}
+
+
+const arr = document.getElementById("value");
+const arrOrigin = arr.textContent;
+function displayValues() {
+        const animal1 = {
+        name: "Percy",
+        age: 1,
+        city: "Jeanerette"
+    };
+    const myArray = Object.values(animal1);
+    let textArr = myArray.toString();
+    document.getElementById("value").innerHTML = textArr;
+}
+
+function displayForLoopReset() {
+    loop.textContent = loopOrigin;
+}
+
+function displayValuesReset() {
+    arr.textContent = arrOrigin;
+}
+
+const objEntries = document.getElementById("objEntries" );
+const objEntriesOrigin = objEntries.textContent;
+function displayObjEntries() {
+    const fruits = {Bananas:300, Oranges:200, Apples:500};
+    let textFruit = "";
+    for (let [fruit, amount] of Object.entries(fruits)) {
+        textFruit += fruit + ": " + amount + "<br>";
+    }
+    document.getElementById("objEntries" ).innerHTML = textFruit;
+}
+function displayObjEntriesReset() {
+    objEntries.textContent = objEntries;
+}
+
+const constr1 = document.getElementById("constr1");
+const constr1Origin = constr1.textContent;
+function displayObjConstr() {
+    function Person(first, last, age, eye) {
+        this.firstName = first;
+        this.lastName = last;
+        this.age = age;
+        this.eyeColor = eye;
+    }
+
+    const myFather = new Person("Fuck", "You", 92, "Amber");
+    document.getElementById("constr1").innerHTML =
+    "My sloth is " + myFather.age + ".";
+}
+function displayObjConstrReset() {
+    constr1.textContent = constr1;
+}
