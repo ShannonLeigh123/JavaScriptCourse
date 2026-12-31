@@ -321,3 +321,81 @@ function displayObjConstr() {
 function displayObjConstrReset() {
     constr1.textContent = constr1;
 }
+
+const propDefVal = document.getElementById("propDefVal");
+const propDefValOrigin = propDefVal.textContent;
+function displayPropDefaultValues() {
+    function Pet(first , last, age, eye) {
+        this.firstName = first;
+        this.lastName = last;
+        this.age = age;
+        this.eyeColor = eye;
+        this.breed = "Feline";
+    }
+
+    const myCat1 = new Pet("Mr.", "Miyagi", 14, "Green");
+    const myCat2 = new Pet("Frankie", "Blue Eyes", 8, "Green");
+    const myCat3 = new Pet("Bastian", "Leigh", 14, "Green");
+
+    document.getElementById("propDefVal").innerHTML =
+    "My loves are: " + "<br>" + myCat1.firstName + "<br>" +
+    myCat2.firstName + "<br>" + myCat3.firstName;
+
+    myCat3.status = "In Kitty Heaven";
+    document.getElementById("bastian").innerHTML =
+    "My cat, "  + myCat3.firstName + " is " + myCat3.status;
+}
+
+function displayPropDefaultValuesReset() {
+    propDefVal.textContent = propDefValOrigin;
+}
+
+const addPropCon = document.getElementById("addPropCon");
+const addPropConOrigin = addPropCon.textContent;
+
+function displayaddPropConstr() {
+// Constructor function for Person Objects
+    function Person(first, last, age, eye) {
+    this.firstName = first;
+    this.lastName = last;
+    this.age = age;
+    this.eyeColor = eye;
+}
+
+// Create 2 Person Objects
+    const myFather = new Person("John", "Doe", 50, "blue");
+    const myMother = new Person("Sally", "Rally", 48, "green");
+
+    // Add a new Property
+    Person.prototype.nationality = "English";
+
+    // Display new Property
+    document.getElementById("addPropCon").innerHTML =
+    "The nationality of my father is " + myFather.nationality;
+}
+
+function displayaddPropConstrReset() {
+    addPropCon.textContent = addPropCon;
+}
+
+const conFunMeth = document.getElementById("conFunMeth");
+const conFunMethOrigin = conFunMeth.textContent;
+function displayConFunMeth() {
+    function MyPets(name, age, gender, furColor) {
+        this.name = name;
+        this.age = age;
+        this.gender = gender;
+        this.furColor = furColor;
+        this.fullBio = function() {
+            return this.name + " is " + this.age + " years old & is a " + this.gender + " with " + this.furColor + " fur."
+        };
+    }
+
+    const myLove = new MyPets("Jack A Black A Bean", 2, "Male", "Tuxedo");
+    document.getElementById("conFunMeth").innerHTML = myLove.fullBio();
+
+}
+
+function displayConFunMethReset() {
+    conFunMeth.textContent = conFunMeth;
+}
